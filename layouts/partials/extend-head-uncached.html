@@ -1,0 +1,92 @@
+{{ if eq .Section "certificates" }}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "name": {{ if eq .Lang "en" }}"Certificates - Sercan Tirnavali"{{ else }}"Sertifikalar - Sercan Tırnavalı"{{ end }},
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "item": {
+        "@type": "EducationalOccupationalCredential",
+        "name": {{ if eq .Lang "en" }}"Generative AI"{{ else }}"Üretken Yapay Zeka (Generative AI)"{{ end }},
+        "credentialCategory": "Certificate",
+        "identifier": "a6223cb0d9202ff2",
+        "dateCreated": "2026-12-13",
+        "recognizedBy": { "@type": "Organization", "name": "Optiwisdom" }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "item": {
+        "@type": "EducationalOccupationalCredential",
+        "name": {{ if eq .Lang "en" }}"Prompt Engineering"{{ else }}"Prompt Engineering (İstem Mühendisliği)"{{ end }},
+        "credentialCategory": "Certificate",
+        "identifier": "80c1d10d0928b7c7",
+        "dateCreated": "2026-12-13",
+        "recognizedBy": { "@type": "Organization", "name": "Optiwisdom" }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "item": {
+        "@type": "EducationalOccupationalCredential",
+        "name": {{ if eq .Lang "en" }}"Artificial Intelligence, Digitalization, and Philosophy of Technology"{{ else }}"Yapay Zeka, Dijitalleşme ve Teknoloji Felsefesi"{{ end }},
+        "credentialCategory": "Certificate",
+        "identifier": "d132ae3ab10e1c9e",
+        "dateCreated": "2026-12-13",
+        "recognizedBy": { "@type": "Organization", "name": "Optiwisdom" }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "item": {
+        "@type": "EducationalOccupationalCredential",
+        "name": "Learn Object Oriented Programming in Python",
+        "credentialCategory": "Certificate",
+        "identifier": "8ee514de-086b-4743-85a2-1c89925130c1",
+        "dateCreated": "2025-03-01",
+        "recognizedBy": { "@type": "Organization", "name": "Boot.dev" }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "item": {
+        "@type": "EducationalOccupationalCredential",
+        "name": "Introduction to Python Course",
+        "credentialCategory": "Certificate",
+        "identifier": "0401676d-c9bb-4c4e-b373-d91e28ba0625",
+        "dateCreated": "2025-02-17",
+        "recognizedBy": { "@type": "Organization", "name": "Boot.dev" }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "item": {
+        "@type": "EducationalOccupationalCredential",
+        "name": "Java Backend Developer (211 hours)",
+        "credentialCategory": "Certificate",
+        "dateCreated": "2024-08",
+        "recognizedBy": { "@type": "Organization", "name": "UPOD / Dijital Gelecek Topluluğu" }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "item": {
+        "@type": "EducationalOccupationalCredential",
+        "name": "Oracle Certified Professional, Java SE",
+        "credentialCategory": "Professional Certification",
+        "recognizedBy": { "@type": "Organization", "name": "Oracle" }
+      }
+    }
+  ]
+}
+</script>
+{{ end }}
