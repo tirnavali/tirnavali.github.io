@@ -13,7 +13,6 @@ tags:
   - "boot.dev"
   - "java backend developer"
   - "upod"
-  - "oracle java"
 ---
 
 Professional certifications, verification IDs, and completed training programs. Click any image to view it full size.
@@ -78,7 +77,6 @@ Professional certifications, verification IDs, and completed training programs. 
   class="border border-neutral-200 dark:border-neutral-700 shadow-sm"
 >}}
 
-- **Oracle Certified Professional, Java SE** — Oracle
 
 ---
 

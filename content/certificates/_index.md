@@ -15,7 +15,6 @@ tags:
   - "boot.dev"
   - "java backend developer"
   - "upod"
-  - "oracle java"
 ---
 
 Aldığım profesyonel sertifikalar, doğrulama kodları ve tamamladığım eğitim programları. Görsellere tıklayarak tam boyutta inceleyebilirsiniz.
@@ -80,7 +79,6 @@ Aldığım profesyonel sertifikalar, doğrulama kodları ve tamamladığım eği
   class="border border-neutral-200 dark:border-neutral-700 shadow-sm"
 >}}
 
-- **Oracle Certified Professional, Java SE** — Oracle
 
 ---
 

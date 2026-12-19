@@ -57,6 +57,7 @@ An open-source project supporting knowledge management and personal productivity
 
 - **Turkish Parliament Library** — Librarian and Software Developer
 - **Ankara University** — PhD student in Artificial Intelligence Studies
+- **Ahmet Yesevi University (Distance Education)** — MSc (Non-Thesis) in Management Information Systems
 - **Hacettepe University** — MSc in Information Management
 - **Hacettepe University** — BSc in Information Management
 

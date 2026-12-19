@@ -10,6 +10,7 @@ I work as a librarian and software developer at the Turkish Parliament Library, 
 ### Education
 
 - **PhD** — Ankara University, Artificial Intelligence Studies (ongoing)
+- **MSc (Non-Thesis)** — Ahmet Yesevi University (Distance Education), Management Information Systems
 - **MSc** — Hacettepe University, Information Management
 - **BSc** — Hacettepe University, Information Management
 

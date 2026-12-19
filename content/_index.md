@@ -57,6 +57,7 @@ Bilgi yönetimi ve kişisel üretkenlik süreçlerini destekleyen açık kaynak 
 
 - **TBMM Kütüphanesi** — Kütüphaneci ve Yazılım Geliştirici
 - **Ankara Üniversitesi** — Yapay Zeka Çalışmaları Doktora Öğrencisi
+- **Ahmet Yesevi Uzaktan Eğitim** — Yönetim Bilişim Sistemleri Tezsiz Yüksek Lisans
 - **Hacettepe Üniversitesi** — Bilgi ve Belge Yönetimi Yüksek Lisans
 - **Hacettepe Üniversitesi** — Bilgi ve Belge Yönetimi Lisans
 

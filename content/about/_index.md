@@ -10,6 +10,7 @@ TBMM Kütüphanesi'nde kütüphaneci ve yazılım geliştirici olarak çalışı
 ### Eğitim
 
 - **Doktora** — Ankara Üniversitesi, Yapay Zeka Çalışmaları (devam ediyor)
+- **Tezsiz Yüksek Lisans** — Ahmet Yesevi Uzaktan Eğitim, Yönetim Bilişim Sistemleri
 - **Yüksek Lisans** — Hacettepe Üniversitesi, Bilgi ve Belge Yönetimi
 - **Lisans** — Hacettepe Üniversitesi, Bilgi ve Belge Yönetimi
 
