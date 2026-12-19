@@ -1,3 +1,56 @@
+{{ if .IsHome }}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Sercan Tırnavalı",
+  "alternateName": "Sercan Tirnavali",
+  "url": "https://sercantirnavali.com/",
+  "image": "https://sercantirnavali.com/img/author.svg",
+  "email": "mailto:sercantirnavali@live.com",
+  "jobTitle": {{ if eq .Lang "en" }}"Librarian & Software Developer"{{ else }}"Kütüphaneci & Yazılım Geliştirici"{{ end }},
+  "description": {{ if eq .Lang "en" }}"Librarian and software developer at the Turkish Parliament Library. Specialized in information retrieval, RAG systems, and digital archives. PhD student in Artificial Intelligence Studies at Ankara University."{{ else }}"TBMM Kütüphanesi'nde kütüphaneci ve yazılım geliştirici. Bilgi erişimi, RAG sistemleri ve dijital arşiv alanlarında uzman. Ankara Üniversitesi Yapay Zeka Çalışmaları doktora öğrencisi."{{ end }},
+  "worksFor": {
+    "@type": "Organization",
+    "name": {{ if eq .Lang "en" }}"Grand National Assembly of Turkey (TBMM) Library"{{ else }}"TBMM Kütüphanesi"{{ end }}
+  },
+  "affiliation": {
+    "@type": "CollegeOrUniversity",
+    "name": {{ if eq .Lang "en" }}"Ankara University"{{ else }}"Ankara Üniversitesi"{{ end }}
+  },
+  "alumniOf": [
+    {
+      "@type": "CollegeOrUniversity",
+      "name": {{ if eq .Lang "en" }}"Ahmet Yesevi University (Distance Education)"{{ else }}"Ahmet Yesevi Uzaktan Eğitim"{{ end }}
+    },
+    {
+      "@type": "CollegeOrUniversity",
+      "name": {{ if eq .Lang "en" }}"Hacettepe University"{{ else }}"Hacettepe Üniversitesi"{{ end }}
+    }
+  ],
+  "knowsAbout": [
+    "Retrieval-Augmented Generation (RAG)",
+    "Generative AI",
+    "Prompt Engineering",
+    "Information Retrieval",
+    "Digital Archives",
+    "Library Science",
+    "Python",
+    "Java",
+    "C#",
+    ".NET Core",
+    "Apache Solr"
+  ],
+  "sameAs": [
+    "https://www.linkedin.com/in/sercan-tirnavali/",
+    "https://github.com/tirnavali",
+    "https://stackoverflow.com/users/8763546/sercan-tirnavali",
+    "https://www.flickr.com/photos/sercant",
+    "https://www.quora.com/profile/Sercan-T%C4%B1rnaval%C4%B1"
+  ]
+}
+</script>
+{{ end }}
 {{ if eq .Section "certificates" }}
 <script type="application/ld+json">
 {
