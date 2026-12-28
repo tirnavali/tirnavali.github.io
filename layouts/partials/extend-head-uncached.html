@@ -6,10 +6,11 @@
   "name": "Sercan Tırnavalı",
   "alternateName": "Sercan Tirnavali",
   "url": "https://sercantirnavali.com/",
-  "image": "https://sercantirnavali.com/img/author.svg",
+  {{- $authorImg := resources.Get "img/author.webp" -}}
+  "image": {{ if $authorImg }}"{{ $authorImg.Permalink }}"{{ else }}"https://sercantirnavali.com/img/author.svg"{{ end }},
   "email": "mailto:sercantirnavali@live.com",
-  "jobTitle": {{ if eq .Lang "en" }}"Librarian & Software Developer"{{ else }}"Kütüphaneci & Yazılım Geliştirici"{{ end }},
-  "description": {{ if eq .Lang "en" }}"Librarian and software developer at the Turkish Parliament Library. Specialized in information retrieval, RAG systems, and digital archives. PhD student in Artificial Intelligence Studies at Ankara University."{{ else }}"TBMM Kütüphanesi'nde kütüphaneci ve yazılım geliştirici. Bilgi erişimi, RAG sistemleri ve dijital arşiv alanlarında uzman. Ankara Üniversitesi Yapay Zeka Çalışmaları doktora öğrencisi."{{ end }},
+  "jobTitle": {{ if eq .Lang "en" }}"Librarian, Software Developer & Document AI Expert"{{ else }}"Kütüphaneci, Yazılım Geliştirici ve Belge Yapay Zekası Uzmanı"{{ end }},
+  "description": {{ if eq .Lang "en" }}"Librarian and software developer at the Turkish Parliament Library. Document AI expert specializing in OCR, layout analysis, information extraction, RAG systems, and Domain-Driven Design (DDD). PhD student in Artificial Intelligence Studies at Ankara University."{{ else }}"TBMM Kütüphanesi'nde kütüphaneci ve yazılım geliştirici. Belge yapay zekası (OCR, sayfa düzeni analizi, bilgi çıkarımı), RAG sistemleri, bilgi erişimi ve Domain-Driven Design (DDD) odaklı yazılım mimarisi alanlarında uzman. Ankara Üniversitesi Yapay Zeka Çalışmaları doktora öğrencisi."{{ end }},
   "worksFor": {
     "@type": "Organization",
     "name": {{ if eq .Lang "en" }}"Grand National Assembly of Turkey (TBMM) Library"{{ else }}"TBMM Kütüphanesi"{{ end }}

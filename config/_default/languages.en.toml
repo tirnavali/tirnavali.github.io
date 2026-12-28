@@ -8,14 +8,14 @@ title = "Sercan Tırnavalı"
   isoCode = "en"
   rtl = false
   dateFormat = "January 2, 2006"
-  description = "Librarian & Software Developer | RAG · Information Retrieval · Digital Archives"
+  description = "Librarian, Software Developer & Document AI Expert | OCR · RAG · Information Retrieval · Domain-Driven Design"
 
 [params.author]
   name = "Sercan Tırnavalı"
   email = "sercantirnavali@live.com"
-  image = "img/author.svg"
-  headline = "Librarian & Software Developer"
-  bio = "Librarian and software developer at the Turkish Parliament Library. Specialized in information retrieval, RAG systems, and digital archives. PhD student in Artificial Intelligence Studies at Ankara University."
+  image = "img/author.webp"
+  headline = "Librarian · Software Developer · Document AI Expert"
+  bio = "Librarian and software developer at the Turkish Parliament Library. Document AI expert specializing in OCR, layout analysis, information extraction, RAG systems, and Domain-Driven Design (DDD). PhD student in Artificial Intelligence Studies at Ankara University."
   links = [
     { linkedin = "https://www.linkedin.com/in/sercan-tirnavali/" },
     { github = "https://github.com/tirnavali" },

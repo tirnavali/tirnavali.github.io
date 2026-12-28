@@ -1,10 +1,10 @@
 ---
-title: "Bilgi, yapay zeka ve yazılımın kesişiminde üretiyorum"
+title: "Kütüphaneci, Yazılım Geliştirici ve Belge Yapay Zekası Uzmanı"
 ---
 
-## Kütüphaneci & Yazılım Geliştirici
+## Kütüphaneci · Yazılım Geliştirici · Belge Yapay Zekası Uzmanı
 
-Bilgi erişimi, RAG sistemleri ve dijital arşivler üzerine çalışıyorum. TBMM Kütüphanesi'ndeki mesleki deneyimimi yazılım geliştirme ve yapay zeka çalışmalarıyla birleştirerek bilgiyi daha erişilebilir, aranabilir ve kullanılabilir hale getirmeye odaklanıyorum.
+Belgelerden anlamlı ve güvenilir bilgi üretmenin merkezinde; **kütüphanecilik**, **yazılım mühendisliği** ve **belge yapay zekası** disiplinlerini birleştiriyorum. TBMM Kütüphanesi'ndeki mesleki deneyimimi; OCR, sayfa düzeni analizi, yapılandırılmış bilgi çıkarımı, RAG sistemleri ve Domain-Driven Design (DDD) odaklı yazılım mimarisiyle birleştirerek kurumsal arşivleri ve bilgi kaynaklarını aranabilir, doğrulanabilir ve yapay zekâya hazır hale getiriyorum.
 
 {{< button href="/about/" >}}
 Hakkımda
@@ -12,24 +12,27 @@ Hakkımda
 {{< button href="/projects/" >}}
 Projelerimi incele
 {{< /button >}}
+{{< button href="/certificates/" >}}
+Sertifikalarım
+{{< /button >}}
 
 ## Uzmanlık Alanlarım
 
+### Belge Yapay Zekası & OCR
+
+Taranmış belgeler ve kurumsal arşivler için OCR, sayfa düzeni analizi (layout analysis), yapılandırılmış bilgi çıkarımı ve dijitalleştirme iş akışları tasarlıyorum.
+
 ### RAG ve üretken yapay zeka
 
-Büyük dil modellerini güvenilir bilgi kaynaklarıyla buluşturan Retrieval-Augmented Generation sistemleri ve retrieval kalitesi üzerine çalışıyorum.
+Büyük dil modellerini güvenilir bilgi kaynaklarıyla buluşturan Retrieval-Augmented Generation (RAG) sistemleri, retrieval kalitesi ve etkili istem mühendisliği (prompt engineering) üzerine çalışıyorum.
 
-### Bilgi erişimi
+### Bilgi erişimi ve dijital arşivler
 
-Arama motorları, doküman sıralama, anlamsal arama ve kullanıcıların doğru bilgiye hızlı ulaşmasını sağlayan çözümler geliştiriyorum.
+Arama motorları (Apache Solr, Elasticsearch), doküman sıralama, anlamsal arama, üstveri standartları ve sürdürülebilir kurumsal arşiv sistemleri geliştiriyorum.
 
-### Dijital arşivler
+### Yazılım geliştirme ve mimari
 
-Arşiv belgelerinin dijitalleştirilmesi, üstveri yönetimi, OCR süreçleri ve kurumsal arşiv uygulamalarıyla ilgileniyorum.
-
-### Yazılım geliştirme
-
-Kütüphane ve arşiv ihtiyaçlarına yönelik sürdürülebilir, araştırılabilir ve kullanışlı yazılım çözümleri üretiyorum.
+Domain-Driven Design (DDD) ilkeleriyle Java, Python ve C#/.NET ekosistemlerinde temiz, modüler ve uzun ömürlü backend çözümleri üretiyorum.
 
 ## Öne Çıkan Projeler
 
@@ -61,6 +64,8 @@ Bilgi yönetimi ve kişisel üretkenlik süreçlerini destekleyen açık kaynak 
 - **Hacettepe Üniversitesi** — Bilgi ve Belge Yönetimi Yüksek Lisans
 - **Hacettepe Üniversitesi** — Bilgi ve Belge Yönetimi Lisans
 
+[Sertifikalarımı incele →](/certificates/)
+
 ## Seçilmiş Yazılar
 
 Bilgi erişimi, yapay zeka, dijital arşivler ve yazılım geliştirme üzerine notlarımı blog bölümünde paylaşıyorum.
@@ -73,6 +78,6 @@ Bilgi erişimi, yapay zeka, dijital arşivler ve yazılım geliştirme üzerine 
 
 ## Birlikte Çalışalım
 
-RAG, bilgi erişimi, dijital arşiv veya kütüphane teknolojileri üzerine bir fikriniz varsa iletişime geçebilirsiniz.
+Belge yapay zekası, RAG, bilgi erişimi, dijital arşiv veya kütüphane teknolojileri üzerine bir fikriniz varsa iletişime geçebilirsiniz.
 
 [İletişime geç →](/contact/)

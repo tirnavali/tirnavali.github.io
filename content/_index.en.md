@@ -1,10 +1,10 @@
 ---
-title: "Building at the intersection of knowledge, AI, and software"
+title: "Librarian, Software Developer & Document AI Expert"
 ---
 
-## Librarian & Software Developer
+## Librarian · Software Developer · Document AI Expert
 
-I work on information retrieval, RAG systems, and digital archives. At the Turkish Parliament Library, I combine professional library experience with software development and AI research to make knowledge more accessible, searchable, and useful.
+I work at the intersection of **library science**, **software engineering**, and **Document AI**. Combining my experience at the Turkish Parliament Library with OCR, page layout analysis, structured information extraction, RAG architectures, and Domain-Driven Design (DDD), I build systems that make institutional archives and knowledge bases searchable, verifiable, and AI-ready.
 
 {{< button href="/about/" >}}
 About me
@@ -12,24 +12,27 @@ About me
 {{< button href="/projects/" >}}
 Explore my projects
 {{< /button >}}
+{{< button href="/certificates/" >}}
+Certificates
+{{< /button >}}
 
 ## Areas of Expertise
 
+### Document AI & OCR
+
+I design OCR, page layout analysis, structured information extraction, and digitization pipelines for scanned documents and institutional archives.
+
 ### RAG and generative AI
 
-I work on Retrieval-Augmented Generation systems that connect large language models with reliable knowledge sources, with a focus on retrieval quality.
+I work on Retrieval-Augmented Generation (RAG) systems, retrieval quality, and structured prompt engineering to ground large language models in reliable sources.
 
-### Information retrieval
+### Information retrieval and digital archives
 
-I build solutions around search engines, document ranking, semantic search, and helping people find the right information quickly.
+I build search and discovery solutions around Apache Solr, Elasticsearch, document ranking, semantic search, and archival metadata standards.
 
-### Digital archives
+### Software development and architecture
 
-My interests include digitization, metadata management, OCR workflows, and institutional archive applications.
-
-### Software development
-
-I create sustainable, searchable, and practical software solutions for library and archive use cases.
+Guided by Domain-Driven Design (DDD), I develop clean, modular, and maintainable backend systems across Java, Python, and C#/.NET.
 
 ## Featured Projects
 
@@ -61,6 +64,8 @@ An open-source project supporting knowledge management and personal productivity
 - **Hacettepe University** — MSc in Information Management
 - **Hacettepe University** — BSc in Information Management
 
+[View my certificates →](/certificates/)
+
 ## Selected Writing
 
 I write about information retrieval, AI, digital archives, and software development on my blog.
@@ -73,6 +78,6 @@ I write about information retrieval, AI, digital archives, and software developm
 
 ## Let’s Work Together
 
-If you are interested in RAG, information retrieval, digital archives, or library technology, feel free to get in touch.
+If you are interested in Document AI, RAG, information retrieval, digital archives, or library technology, feel free to get in touch.
 
 [Get in touch →](/contact/)

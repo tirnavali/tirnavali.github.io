@@ -8,14 +8,14 @@ title = "Sercan Tırnavalı"
   isoCode = "tr"
   rtl = false
   dateFormat = "2 January 2006"
-  description = "Kütüphaneci & Yazılım Geliştirici | RAG · Bilgi Erişimi · Dijital Arşiv"
+  description = "Kütüphaneci, Yazılım Geliştirici ve Belge Yapay Zekası Uzmanı | OCR · RAG · Bilgi Erişimi · DDD"
 
 [params.author]
   name = "Sercan Tırnavalı"
   email = "sercantirnavali@live.com"
-  image = "img/author.svg"
-  headline = "Kütüphaneci & Yazılım Geliştirici"
-  bio = "TBMM Kütüphanesi'nde kütüphaneci ve yazılım geliştirici. Bilgi erişimi, RAG sistemleri ve dijital arşiv alanlarında uzman. Ankara Üniversitesi Yapay Zeka Çalışmaları doktora öğrencisi."
+  image = "img/author.webp"
+  headline = "Kütüphaneci · Yazılım Geliştirici · Belge Yapay Zekası Uzmanı"
+  bio = "TBMM Kütüphanesi'nde kütüphaneci ve yazılım geliştirici. Belge yapay zekası (OCR, sayfa düzeni analizi, bilgi çıkarımı), RAG sistemleri, bilgi erişimi ve Domain-Driven Design (DDD) odaklı yazılım mimarisi alanlarında uzman. Ankara Üniversitesi Yapay Zeka Çalışmaları doktora öğrencisi."
   links = [
     { linkedin = "https://www.linkedin.com/in/sercan-tirnavali/" },
     { github = "https://github.com/tirnavali" },
