@@ -35,6 +35,7 @@
     "Information Extraction",
     "Generative AI",
     "Prompt Engineering",
+    "Domain-Driven Design",
     "Information Retrieval",
     "Digital Archives",
     "Library Science",
@@ -62,8 +63,8 @@
     {
       "@type": "ItemList",
       "name": {{ if eq .Lang "en" }}"Certificates - Sercan Tirnavali"{{ else }}"Sertifikalar - Sercan Tırnavalı"{{ end }},
-      "description": {{ if eq .Lang "en" }}"Verified professional certifications earned by Sercan Tirnavali in Document AI (OCR, page layout, information extraction), generative AI, prompt engineering, Python, and Java backend development."{{ else }}"Sercan Tırnavalı'nın belge yapay zekâsı (OCR, sayfa düzeni, bilgi çıkarımı), üretken yapay zeka, prompt engineering, Python ve Java backend alanlarındaki doğrulanabilir sertifikaları."{{ end }},
-      "numberOfItems": 7,
+      "description": {{ if eq .Lang "en" }}"Verified professional certifications earned by Sercan Tirnavali in Document AI (OCR, page layout, information extraction), generative AI, prompt engineering, Domain-Driven Design (DDD), Python, and Java backend development."{{ else }}"Sercan Tırnavalı'nın belge yapay zekâsı (OCR, sayfa düzeni, bilgi çıkarımı), üretken yapay zeka, prompt engineering, Domain-Driven Design (DDD), Python ve Java backend alanlarındaki doğrulanabilir sertifikaları."{{ end }},
+      "numberOfItems": 8,
       "itemListElement": [
         {
           "@type": "ListItem",
@@ -129,6 +130,26 @@
           "position": 5,
           "item": {
             "@type": "EducationalOccupationalCredential",
+            "name": {{ if eq .Lang "en" }}"Domain-Driven Design (26 hours)"{{ else }}"Domain-Driven Design (26 saat)"{{ end }},
+            "description": {{ if eq .Lang "en" }}"26-hour training certificate covering strategic and tactical Domain-Driven Design (DDD), bounded contexts, aggregates, entities, value objects, and software architecture."{{ else }}"Stratejik ve taktiksel Domain-Driven Design (DDD) ilkeleri, bounded context tasarımı, aggregate ve entity/value object modelleme üzerine 26 saatlik eğitim sertifikası."{{ end }},
+            "credentialCategory": "Certificate",
+            "identifier": "BG-EHX8-Y6VN",
+            "url": "https://app.backendguru.com/c/BG-EHX8-Y6VN?lang=en",
+            "dateCreated": "2026-12",
+            "about": [
+              "Domain-Driven Design",
+              "Software Architecture",
+              "Bounded Context",
+              "Backend Development"
+            ],
+            "recognizedBy": { "@type": "Organization", "name": "Backend Guru", "url": "https://app.backendguru.com/" }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "item": {
+            "@type": "EducationalOccupationalCredential",
             "name": "Learn Object Oriented Programming in Python",
             "credentialCategory": "Certificate",
             "identifier": "8ee514de-086b-4743-85a2-1c89925130c1",
@@ -139,7 +160,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 6,
+          "position": 7,
           "item": {
             "@type": "EducationalOccupationalCredential",
             "name": "Introduction to Python Course",
@@ -152,7 +173,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 7,
+          "position": 8,
           "item": {
             "@type": "EducationalOccupationalCredential",
             "name": "Java Backend Developer (211 hours)",
@@ -187,7 +208,7 @@
           "name": {{ if eq .Lang "en" }}"What software development certifications does Sercan Tirnavali hold?"{{ else }}"Sercan Tırnavalı'nın yazılım geliştirme alanındaki sertifikaları nelerdir?"{{ end }},
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": {{ if eq .Lang "en" }}"In software engineering, Sercan Tirnavali holds Learn Object Oriented Programming in Python (March 1, 2025) and Introduction to Python Course (February 17, 2025) from Boot.dev, as well as a 211-hour Java Backend Developer certificate from UPOD / Digital Future Community (August 2024)."{{ else }}"Yazılım geliştirme alanında Boot.dev tarafından verilen Learn Object Oriented Programming in Python (1 Mart 2025) ve Introduction to Python Course (17 Şubat 2025) sertifikaları ile UPOD / Dijital Gelecek Topluluğu'ndan alınan 211 saatlik Java Backend Developer sertifikası bulunmaktadır."{{ end }}
+            "text": {{ if eq .Lang "en" }}"In software engineering, Sercan Tirnavali holds a 26-hour Domain-Driven Design certificate from Backend Guru (December 2026, verification ID: BG-EHX8-Y6VN, https://app.backendguru.com/c/BG-EHX8-Y6VN?lang=en), Learn Object Oriented Programming in Python (March 1, 2025) and Introduction to Python Course (February 17, 2025) from Boot.dev, as well as a 211-hour Java Backend Developer certificate from UPOD / Digital Future Community (August 2024)."{{ else }}"Yazılım geliştirme alanında Backend Guru tarafından verilen 26 saatlik Domain-Driven Design sertifikası (Aralık 2026, doğrulama ID: BG-EHX8-Y6VN, https://app.backendguru.com/c/BG-EHX8-Y6VN?lang=en), Boot.dev tarafından verilen Learn Object Oriented Programming in Python (1 Mart 2025) ve Introduction to Python Course (17 Şubat 2025) sertifikaları ile UPOD / Dijital Gelecek Topluluğu'ndan alınan 211 saatlik Java Backend Developer sertifikası bulunmaktadır."{{ end }}
           }
         }
       ]
