@@ -244,11 +244,12 @@
   "@graph": [
     {
       "@type": "TechArticle",
+      "@id": "{{ $.Permalink }}#article",
       "headline": {{ $.Title | jsonify }},
       "description": {{ $.Description | jsonify }},
       "url": {{ $.Permalink | jsonify }},
       "mainEntityOfPage": {{ $.Permalink | jsonify }},
-      "image": "https://sercantirnavali.com/images/surya-benchmark/benchmark_overview.png",
+      "image": {{ if eq $.Lang "en" }}"https://sercantirnavali.com/images/surya-benchmark/benchmark_overview_en.png"{{ else }}"https://sercantirnavali.com/images/surya-benchmark/benchmark_overview.png"{{ end }},
       "datePublished": "2026-12-28",
       "dateModified": "2026-12-28",
       "inLanguage": {{ if eq $.Lang "en" }}"en"{{ else }}"tr"{{ end }},
@@ -261,6 +262,7 @@
       "publisher": {
         "@type": "Person",
         "name": "Sercan Tırnavalı",
+        "alternateName": "Sercan Tirnavali",
         "url": "https://sercantirnavali.com/"
       },
       "keywords": {{ if eq $.Lang "en" }}"Ottoman Turkish OCR, Ottoman HTR, Rik'a handwriting recognition, Surya 2.5 benchmark, Kraken HTR, KenLM, Vesaik Rika HTR, Document AI"{{ else }}"Osmanlıca OCR, Osmanlıca HTR, Rik'a el yazması tanıma, Surya 2.5 benchmark, Kraken HTR, KenLM, Vesaik Rika HTR, Belge Yapay Zekası"{{ end }},
@@ -272,16 +274,21 @@
         { "@type": "Thing", "name": "Kraken HTR" },
         { "@type": "Thing", "name": "KenLM" },
         { "@type": "Thing", "name": "Document AI" }
-      ]
+      ],
+      "citation": { "@id": "{{ $.Permalink }}#dataset" }
     },
     {
       "@type": "Dataset",
+      "@id": "{{ $.Permalink }}#dataset",
       "name": {{ if eq $.Lang "en" }}"Ottoman Rik'a 11-Page Oracle GT Validation Benchmark (445 Lines)"{{ else }}"Osmanlıca Rik'a 11 Sayfalık Oracle GT Doğrulama Benchmark Kümesi (445 Satır)"{{ end }},
       "description": {{ if eq $.Lang "en" }}"11 held-out Ottoman Turkish Rik'a archival validation pages (445 Arabic-script lines, 30,160 normalized characters, 4,866 words) verified by PhD-holding Ottoman Turkish specialists with zero training data leakage."{{ else }}"Osmanlı Türkçesi bilen doktor unvanlı uzmanlar tarafından doğrulanmış, eğitim sızıntısı olmayan 11 doğrulama sayfası (445 Arap harfli satır, 30.160 normalize karakter, 4.866 kelime)."{{ end }},
+      "url": {{ $.Permalink | jsonify }},
+      "isAccessibleForFree": false,
       "inLanguage": "ota",
       "creator": {
         "@type": "Person",
         "name": "Sercan Tırnavalı",
+        "alternateName": "Sercan Tirnavali",
         "url": "https://sercantirnavali.com/"
       },
       "variableMeasured": [
@@ -294,13 +301,14 @@
     },
     {
       "@type": "FAQPage",
+      "@id": "{{ $.Permalink }}#faq",
       "mainEntity": [
         {
           "@type": "Question",
           "name": {{ if eq $.Lang "en" }}"Can Surya 2.5 read Ottoman Turkish Rik'a handwriting without fine-tuning?"{{ else }}"Surya 2.5 ince ayar yapmadan Osmanlıca Rik’a el yazmasını okuyabilir mi?"{{ end }},
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": {{ if eq $.Lang "en" }}"No. Across 11 held-out validation pages (445 Oracle GT lines), zero-shot Surya 2.5 Q8_0 produced 59.63% normalized CER and 112.68% WER. On the exact same crops, Vesaik Rika HTR v0.2.0-alpha achieved 15.63% CER greedy and 13.86% CER with KenLM. The only two lines below 20% CER for Surya were printed ledger headers, not handwriting."{{ else }}"Hayır. 11 doğrulama sayfasındaki 445 Oracle GT satırında zero-shot Surya 2.5 Q8_0 %59.63 normalize CER ve %112.68 WER üretti. Aynı kırpımlarda Vesaik Rika HTR v0.2.0-alpha greedy modda %15.63 CER, + KenLM ile %13.86 CER elde etti. Surya’nın %20 CER altına inebildiği tek 2 satır el yazısı değil, matbu başlık satırlarıdır."{{ end }}
+            "text": {{ if eq $.Lang "en" }}"No. Across 11 held-out validation pages (445 Oracle GT lines), zero-shot Surya 2.5 Q8_0 produced 59.63% normalized CER and 112.68% WER. On the exact same crops, Vesaik Rika HTR v0.2.0-alpha achieved 15.63% CER greedy and 13.86% CER with KenLM. The only two lines where Surya dropped below 20% CER were printed ledger headers, not handwriting."{{ else }}"Hayır. 11 doğrulama sayfasındaki 445 Oracle GT satırında zero-shot Surya 2.5 Q8_0 %59,63 normalize CER ve %112,68 WER üretti. Aynı kırpımlarda Vesaik Rika HTR v0.2.0-alpha greedy modda %15,63 CER, + KenLM ile %13,86 CER elde etti. Surya’nın %20 CER altına inebildiği tek 2 satır el yazısı değil, matbu başlık satırlarıdır."{{ end }}
           }
         },
         {
@@ -308,7 +316,7 @@
           "name": {{ if eq $.Lang "en" }}"Why did Surya 2.5 fail on historical Ottoman Rik'a manuscripts?"{{ else }}"Surya 2.5 Osmanlıca Rik’a belgelerinde neden başarısız oldu?"{{ end }},
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": {{ if eq $.Lang "en" }}"Three domain-mismatch patterns drove most errors: emitting Urdu glyphs on 91/445 lines (20.4%), unstable Arabic/Persian encoding (75/445 lines with ي/ك, 45 spurious گ, 0/16 ژ recovered), and emitting 8 <img> logo/stamp/sketch hallucinations plus 1 LaTeX equation on short or tilted crops."{{ else }}"En belirgin üç neden alan uyumsuzluğudur: 91/445 satırda (%20.4) Urduca glifler üretmesi, 75/445 satırda (%16.9) kanonik dışı Arapça ي/ك ve 45 hatalı گ üretip ژ harfinin tamamını (16/16) kaçırması ve kısa/eğik satırlarda 8 adet <img> logo/mühür/çizim halüsinasyonu ile 1 LaTeX denklem çıktısı vermesidir."{{ end }}
+            "text": {{ if eq $.Lang "en" }}"Three domain-mismatch and line-crop patterns drove most errors: emitting Urdu glyphs on 91/445 lines (20.4%), unstable Arabic/Persian encoding (75/445 lines (16.9%) with ي/ك and 0/16 ژ recovered), and emitting 8 <img> logo/stamp/sketch hallucinations plus 1 LaTeX equation on short or ruled crops."{{ else }}"En belirgin üç neden alan uyumsuzluğu ve kırpım bağlamı eksikliğidir: 91/445 satırda (%20,4) Urduca glifler üretmesi, 75/445 satırda (%16,9) kanonik dışı Arapça ي/ك üretip ژ harfinin tamamını (16/16) kaçırması ve kısa/çizgili satır kırpımlarında 8 adet <img> logo/mühür/çizim halüsinasyonu ile 1 LaTeX denklem çıktısı vermesidir."{{ end }}
           }
         },
         {
@@ -316,7 +324,7 @@
           "name": {{ if eq $.Lang "en" }}"How much faster is Vesaik Rika HTR v0.2.0-alpha than Surya 2.5 on CPU?"{{ else }}"CPU üzerinde Vesaik Rika HTR v0.2.0-alpha, Surya 2.5’ten ne kadar hızlıdır?"{{ end }},
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": {{ if eq $.Lang "en" }}"On an Intel Core i7-10700 CPU, Vesaik Rika HTR v0.2.0-alpha averaged 794.1 ms/line (~811.5 ms/line with KenLM), whereas Surya 2.5 Q8_0 (llama-server, 12 threads, --parallel 1) averaged 2,617.4 ms/line (max 8,670.8 ms), making the domain-specific HTR model 3.3x faster."{{ else }}"Intel Core i7-10700 CPU üzerinde Vesaik Rika HTR v0.2.0-alpha ortalama 794.1 ms/satır (KenLM ile yaklaşık 811.5 ms/satır) hızında çalışırken, Surya 2.5 Q8_0 (llama-server, 12 thread, --parallel 1) ortalama 2.617.4 ms/satır sürdü. Alan-özel HTR modeli CPU’da 3.3× daha hızlıdır."{{ end }}
+            "text": {{ if eq $.Lang "en" }}"On an Intel Core i7-10700 CPU, Vesaik Rika HTR v0.2.0-alpha (batch_size=8) averaged 794.1 ms/line (~811.5 ms/line with KenLM), whereas Surya 2.5 Q8_0 (llama-server, 12 threads, --parallel 1) averaged 2,617.4 ms/line (max 8,670.8 ms), making the domain-specific HTR model 3.3x faster than greedy and 3.2x faster with KenLM."{{ else }}"Intel Core i7-10700 CPU üzerinde Vesaik Rika HTR v0.2.0-alpha (batch_size=8) ortalama 794,1 ms/satır (KenLM ile yaklaşık 811,5 ms/satır) hızında çalışırken, Surya 2.5 Q8_0 (llama-server, 12 thread, --parallel 1) ortalama 2.617,4 ms/satır (maksimum 8.670,8 ms) sürdü. Alan-özel HTR modeli CPU’da greedy modda 3,3×, KenLM ile 3,2× daha hızlıdır."{{ end }}
           }
         },
         {
@@ -324,7 +332,7 @@
           "name": {{ if eq $.Lang "en" }}"How much does KenLM improve Ottoman HTR accuracy?"{{ else }}"KenLM dil modeli Osmanlıca HTR doğruluğunu ne kadar artırıyor?"{{ end }},
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": {{ if eq $.Lang "en" }}"On the exact same 11 pages (445 lines, 4,866 words) with beam_width=16, alpha=0.1, and beta=0.5, KenLM reduced normalized CER from 15.32% to 13.86% (-1.46 pp) and normalized WER from 54.26% to 48.76% (-5.50 pp), adding only +17.4 ms/line."{{ else }}"Birebir aynı 11 sayfa (445 satır, 4.866 kelime) üzerinde beam_width=16, alpha=0.1, beta=0.5 ayarlarıyla KenLM, normalize CER değerini %15.32’den %13.86’ya (-1.46 puan), normalize WER değerini ise %54.26’dan %48.76’ya (-5.50 puan) düşürdü ve satır başına yalnızca +17.4 ms ek gecikme getirdi."{{ end }}
+            "text": {{ if eq $.Lang "en" }}"On the exact same 11 pages (445 lines, 4,866 words) in a Linux/Docker run with beam_width=16, alpha=0.1, and beta=0.5, KenLM reduced Vesaik Rika HTR v0.2.0-alpha from its same-environment greedy baseline (15.32% CER / 54.26% WER) to 13.86% CER (-1.46 pp) and 48.76% WER (-5.50 pp), adding +17.4 ms/line."{{ else }}"Birebir aynı 11 sayfa (445 satır, 4.866 kelime) üzerinde Linux/Docker ortamında beam_width=16, alpha=0,1, beta=0,5 ayarlarıyla KenLM, Vesaik Rika HTR v0.2.0-alpha modelinin aynı ortamdaki greedy tabanını (%15,32 CER / %54,26 WER) %13,86 CER (-1,46 puan) ve %48,76 WER (-5,50 puan) düzeyine indirdi ve satır başına +17,4 ms ek gecikme getirdi."{{ end }}
           }
         },
         {
@@ -332,15 +340,15 @@
           "name": {{ if eq $.Lang "en" }}"Was there any training data leakage, and how was Ground Truth verified?"{{ else }}"Benchmark’ta eğitim sızıntısı (data leakage) var mı ve Ground Truth nasıl doğrulandı?"{{ end }},
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": {{ if eq $.Lang "en" }}"No, there was no training data leakage. The 106-page PAGE-XML dataset was split with seed=42 and val_ratio=0.15 into 90 training and 16 validation pages; all 11 Arabic-script GT pages evaluated reside strictly in the validation split. All Ground Truth transcriptions were verified by PhD-holding specialists in Ottoman Turkish."{{ else }}"Hayır, eğitim sızıntısı yoktur. 106 sayfalık PAGE-XML koleksiyonu seed=42 ve val_ratio=0.15 ile 90 eğitim / 16 doğrulama sayfasına ayrılmıştır; test edilen 11 Arapça GT sayfasının tamamı yalnızca doğrulama kümesindedir. Tüm Ground Truth transkripsiyonları Osmanlı Türkçesi bilen doktor unvanlı uzmanlar tarafından doğrulanmıştır."{{ end }}
+            "text": {{ if eq $.Lang "en" }}"No, there was no training data leakage. The 106-page PAGE-XML dataset was deterministically split into 90 training and 16 validation pages; all 11 Arabic-script GT pages evaluated reside strictly in the validation split. All Ground Truth transcriptions were verified by PhD-holding specialists in Ottoman Turkish."{{ else }}"Hayır, eğitim sızıntısı yoktur. 106 sayfalık PAGE-XML koleksiyonu deterministik olarak 90 eğitim / 16 doğrulama sayfasına ayrılmıştır; test edilen 11 Arapça GT sayfasının tamamı yalnızca doğrulama kümesindedir. Tüm Ground Truth transkripsiyonları Osmanlı Türkçesi bilen doktor unvanlı uzmanlar tarafından doğrulanmıştır."{{ end }}
           }
         },
         {
           "@type": "Question",
-          "name": {{ if eq $.Lang "en" }}"Is Vesaik Rika HTR v0.2.0-alpha production-ready?"{{ else }}"Vesaik Rika HTR v0.2.0-alpha production-ready midir?"{{ end }},
+          "name": {{ if eq $.Lang "en" }}"What will be tested next with Surya 2.5?"{{ else }}"Sonraki aşamada Surya 2.5 ile ne test edilecek?"{{ end }},
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": {{ if eq $.Lang "en" }}"No. Vesaik Rika HTR v0.2.0-alpha (slug: vesaik-rika-htr-0.2.0-alpha) is our second experimental Kraken-based CTC iteration and is not yet production-ready. Per Semantic Versioning, MAJOR=0 and -alpha indicate that future releases may change both weights and output contracts such as kaf_only=true to false."{{ else }}"Hayır. Vesaik Rika HTR v0.2.0-alpha (slug: vesaik-rika-htr-0.2.0-alpha), Kraken tabanlı CTC mimarisi kullanan 2. deneysel sürümdür ve henüz production-ready değildir. SemVer’deki MAJOR=0 ve -alpha etiketi, ilerleyen sürümlerde çıktı sözleşmesinin ve model ağırlıklarının değişeceğini gösterir."{{ end }}
+            "text": {{ if eq $.Lang "en" }}"Two follow-up experiments are planned: evaluating Surya 2.5 on GPU in full-page mode without line-crop or CPU Q8_0 limitations, and building an Ottoman printed (matbu) Ground Truth dataset to test Surya 2.5 specifically on printed Ottoman documents."{{ else }}"İki yeni deney planlanmaktadır: İlk olarak Surya 2.5’in GPU üzerinde ve tam sayfa (full-page) modunda test edilerek satır kırpımı kısıtı ile Q8_0 CPU darboğazı olmadan başarımı ölçülecek; ikinci olarak Osmanlıca matbu (basılı) belgeler için Ground Truth (GT) oluşturularak Surya 2.5’in matbu Osmanlıca performansı değerlendirilecektir."{{ end }}
           }
         }
       ]
