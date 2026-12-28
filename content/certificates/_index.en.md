@@ -29,11 +29,11 @@ tags:
 | Certificate | Issuer | Date | Domain | Verification |
 |---|---|---|---|---|
 | Document AI: OCR, Page Layout, and Information Extraction | Optiwisdom | December 27, 2026 | Document AI & OCR | [`a346c41e0b4c692b`](https://onkupon.com/tutor-certificate?cert_hash=a346c41e0b4c692b) |
-| Generative AI | Optiwisdom | December 13, 2026 | Generative AI | `a6223cb0d9202ff2` |
-| Prompt Engineering | Optiwisdom | December 13, 2026 | Prompt Engineering | `80c1d10d0928b7c7` |
-| Artificial Intelligence, Digitalization, and Philosophy of Technology | Optiwisdom | December 13, 2026 | AI Ethics & Philosophy | `d132ae3ab10e1c9e` |
-| Learn Object Oriented Programming in Python | Boot.dev | March 1, 2025 | Python & OOP | `8ee514de-086b-4743-85a2-1c89925130c1` |
-| Introduction to Python Course | Boot.dev | February 17, 2025 | Python Fundamentals | `0401676d-c9bb-4c4e-b373-d91e28ba0625` |
+| Generative AI | Optiwisdom | December 13, 2026 | Generative AI | [`a6223cb0d9202ff2`](https://onkupon.com/tutor-certificate?cert_hash=a6223cb0d9202ff2) |
+| Prompt Engineering | Optiwisdom | December 13, 2026 | Prompt Engineering | [`80c1d10d0928b7c7`](https://onkupon.com/tutor-certificate?cert_hash=80c1d10d0928b7c7) |
+| Artificial Intelligence, Digitalization, and Philosophy of Technology | Optiwisdom | December 13, 2026 | AI Ethics & Philosophy | [`d132ae3ab10e1c9e`](https://onkupon.com/tutor-certificate?cert_hash=d132ae3ab10e1c9e) |
+| Learn Object Oriented Programming in Python | Boot.dev | March 1, 2025 | Python & OOP | [`8ee514de-086b-4743-85a2-1c89925130c1`](https://www.boot.dev/certificates/8ee514de-086b-4743-85a2-1c89925130c1) |
+| Introduction to Python Course | Boot.dev | February 17, 2025 | Python Fundamentals | [`0401676d-c9bb-4c4e-b373-d91e28ba0625`](https://www.boot.dev/certificates/0401676d-c9bb-4c4e-b373-d91e28ba0625) |
 | Java Backend Developer (211 hours) | UPOD / Digital Future Community | August 2024 | Java Backend | Program Completion Certificate |
 
 ---
@@ -58,7 +58,7 @@ Certificate of achievement covering large language models (LLMs) and generative 
 {{< figure
   src="certificates/optiwisdom-uretken-yapay-zeka-generative-ai.webp"
   alt="Sercan Tirnavali - Generative AI Certificate of Achievement, Optiwisdom, December 2026"
-  caption="**Optiwisdom** · December 13, 2026 · Verification ID: `a6223cb0d9202ff2` — Certificate of achievement covering large language models and generative AI fundamentals."
+  caption="**Optiwisdom** · December 13, 2026 · Verification ID: [`a6223cb0d9202ff2`](https://onkupon.com/tutor-certificate?cert_hash=a6223cb0d9202ff2) — Certificate of achievement covering large language models and generative AI fundamentals."
   class="border border-neutral-200 dark:border-neutral-700 shadow-sm"
 >}}
 
@@ -69,7 +69,7 @@ Certificate of achievement covering effective prompt design and structured inter
 {{< figure
   src="certificates/optiwisdom-prompt-engineering-istem-muhendisligi.webp"
   alt="Sercan Tirnavali - Prompt Engineering Certificate of Achievement, Optiwisdom, December 2026"
-  caption="**Optiwisdom** · December 13, 2026 · Verification ID: `80c1d10d0928b7c7` — Certificate of achievement covering effective prompt design and structured interaction with AI models."
+  caption="**Optiwisdom** · December 13, 2026 · Verification ID: [`80c1d10d0928b7c7`](https://onkupon.com/tutor-certificate?cert_hash=80c1d10d0928b7c7) — Certificate of achievement covering effective prompt design and structured interaction with AI models."
   class="border border-neutral-200 dark:border-neutral-700 shadow-sm"
 >}}
 
@@ -80,7 +80,7 @@ Certificate of achievement on the societal, ethical, and philosophical dimension
 {{< figure
   src="certificates/optiwisdom-yapay-zeka-dijitallesme-teknoloji-felsefesi.webp"
   alt="Sercan Tirnavali - Artificial Intelligence, Digitalization, and Philosophy of Technology Certificate of Achievement, Optiwisdom, December 2026"
-  caption="**Optiwisdom** · December 13, 2026 · Verification ID: `d132ae3ab10e1c9e` — Certificate of achievement on the societal, ethical, and philosophical dimensions of AI and digital transformation."
+  caption="**Optiwisdom** · December 13, 2026 · Verification ID: [`d132ae3ab10e1c9e`](https://onkupon.com/tutor-certificate?cert_hash=d132ae3ab10e1c9e) — Certificate of achievement on the societal, ethical, and philosophical dimensions of AI and digital transformation."
   class="border border-neutral-200 dark:border-neutral-700 shadow-sm"
 >}}
 
@@ -93,7 +93,7 @@ Training certificate on object-oriented programming (OOP) principles and softwar
 {{< figure
   src="certificates/bootdev-object-oriented-programming-python.webp"
   alt="Sercan Tirnavali - Learn Object Oriented Programming in Python Certificate, Boot.dev, March 2025"
-  caption="**Boot.dev** · March 1, 2025 · Verification ID: `8ee514de-086b-4743-85a2-1c89925130c1` — Object-oriented programming (OOP) principles and software design in Python."
+  caption="**Boot.dev** · March 1, 2025 · Verification ID: [`8ee514de-086b-4743-85a2-1c89925130c1`](https://www.boot.dev/certificates/8ee514de-086b-4743-85a2-1c89925130c1) — Object-oriented programming (OOP) principles and software design in Python."
   class="border border-neutral-200 dark:border-neutral-700 shadow-sm"
 >}}
 
@@ -104,7 +104,7 @@ Training certificate covering programming fundamentals, data structures (`list`,
 {{< figure
   src="certificates/bootdev-introduction-to-python.webp"
   alt="Sercan Tirnavali - Introduction to Python Course Certificate, Boot.dev, February 2025"
-  caption="**Boot.dev** · February 17, 2025 · Verification ID: `0401676d-c9bb-4c4e-b373-d91e28ba0625` — Programming fundamentals, lists, sets and dicts, loops and conditionals, data structures, control flow, exceptions, functions, and debugging."
+  caption="**Boot.dev** · February 17, 2025 · Verification ID: [`0401676d-c9bb-4c4e-b373-d91e28ba0625`](https://www.boot.dev/certificates/0401676d-c9bb-4c4e-b373-d91e28ba0625) — Programming fundamentals, lists, sets and dicts, loops and conditionals, data structures, control flow, exceptions, functions, and debugging."
   class="border border-neutral-200 dark:border-neutral-700 shadow-sm"
 >}}
 

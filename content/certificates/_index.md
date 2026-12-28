@@ -32,11 +32,11 @@ tags:
 | Sertifika | Kurum | Tarih | Alan | Doğrulama |
 |---|---|---|---|---|
 | Belge Yapay Zekâsı: OCR, Sayfa Düzeni ve Bilgi Çıkarımı | Optiwisdom | 27 Aralık 2026 | Belge Yapay Zekâsı & OCR | [`a346c41e0b4c692b`](https://onkupon.com/tutor-certificate?cert_hash=a346c41e0b4c692b) |
-| Üretken Yapay Zeka (Generative AI) | Optiwisdom | 13 Aralık 2026 | Üretken Yapay Zeka | `a6223cb0d9202ff2` |
-| Prompt Engineering (İstem Mühendisliği) | Optiwisdom | 13 Aralık 2026 | İstem Mühendisliği | `80c1d10d0928b7c7` |
-| Yapay Zeka, Dijitalleşme ve Teknoloji Felsefesi | Optiwisdom | 13 Aralık 2026 | Yapay Zeka Etiği & Felsefesi | `d132ae3ab10e1c9e` |
-| Learn Object Oriented Programming in Python | Boot.dev | 1 Mart 2025 | Python & OOP | `8ee514de-086b-4743-85a2-1c89925130c1` |
-| Introduction to Python Course | Boot.dev | 17 Şubat 2025 | Python Temelleri | `0401676d-c9bb-4c4e-b373-d91e28ba0625` |
+| Üretken Yapay Zeka (Generative AI) | Optiwisdom | 13 Aralık 2026 | Üretken Yapay Zeka | [`a6223cb0d9202ff2`](https://onkupon.com/tutor-certificate?cert_hash=a6223cb0d9202ff2) |
+| Prompt Engineering (İstem Mühendisliği) | Optiwisdom | 13 Aralık 2026 | İstem Mühendisliği | [`80c1d10d0928b7c7`](https://onkupon.com/tutor-certificate?cert_hash=80c1d10d0928b7c7) |
+| Yapay Zeka, Dijitalleşme ve Teknoloji Felsefesi | Optiwisdom | 13 Aralık 2026 | Yapay Zeka Etiği & Felsefesi | [`d132ae3ab10e1c9e`](https://onkupon.com/tutor-certificate?cert_hash=d132ae3ab10e1c9e) |
+| Learn Object Oriented Programming in Python | Boot.dev | 1 Mart 2025 | Python & OOP | [`8ee514de-086b-4743-85a2-1c89925130c1`](https://www.boot.dev/certificates/8ee514de-086b-4743-85a2-1c89925130c1) |
+| Introduction to Python Course | Boot.dev | 17 Şubat 2025 | Python Temelleri | [`0401676d-c9bb-4c4e-b373-d91e28ba0625`](https://www.boot.dev/certificates/0401676d-c9bb-4c4e-b373-d91e28ba0625) |
 | Java Backend Developer (211 saat) | UPOD / Dijital Gelecek Topluluğu | Ağustos 2024 | Java Backend | Eğitim Tamamlama Belgesi |
 
 ---
@@ -61,7 +61,7 @@ Büyük dil modelleri (LLM) ve üretken yapay zeka temelleri üzerine başarı s
 {{< figure
   src="certificates/optiwisdom-uretken-yapay-zeka-generative-ai.webp"
   alt="Sercan Tırnavalı - Üretken Yapay Zeka (Generative AI) Başarı Sertifikası, Optiwisdom, Aralık 2026"
-  caption="**Optiwisdom** · 13 Aralık 2026 · Doğrulama ID: `a6223cb0d9202ff2` — Büyük dil modelleri ve üretken yapay zeka temelleri üzerine başarı sertifikası."
+  caption="**Optiwisdom** · 13 Aralık 2026 · Doğrulama ID: [`a6223cb0d9202ff2`](https://onkupon.com/tutor-certificate?cert_hash=a6223cb0d9202ff2) — Büyük dil modelleri ve üretken yapay zeka temelleri üzerine başarı sertifikası."
   class="border border-neutral-200 dark:border-neutral-700 shadow-sm"
 >}}
 
@@ -72,7 +72,7 @@ Etkili istem tasarımı ve yapay zeka modelleriyle yapılandırılmış iletişi
 {{< figure
   src="certificates/optiwisdom-prompt-engineering-istem-muhendisligi.webp"
   alt="Sercan Tırnavalı - Prompt Engineering (İstem Mühendisliği) Başarı Sertifikası, Optiwisdom, Aralık 2026"
-  caption="**Optiwisdom** · 13 Aralık 2026 · Doğrulama ID: `80c1d10d0928b7c7` — Etkili istem tasarımı ve yapay zeka modelleriyle yapılandırılmış iletişim üzerine başarı sertifikası."
+  caption="**Optiwisdom** · 13 Aralık 2026 · Doğrulama ID: [`80c1d10d0928b7c7`](https://onkupon.com/tutor-certificate?cert_hash=80c1d10d0928b7c7) — Etkili istem tasarımı ve yapay zeka modelleriyle yapılandırılmış iletişim üzerine başarı sertifikası."
   class="border border-neutral-200 dark:border-neutral-700 shadow-sm"
 >}}
 
@@ -83,7 +83,7 @@ Yapay zekanın toplumsal, etik ve felsefi boyutları ile dijital dönüşüm üz
 {{< figure
   src="certificates/optiwisdom-yapay-zeka-dijitallesme-teknoloji-felsefesi.webp"
   alt="Sercan Tırnavalı - Yapay Zeka, Dijitalleşme ve Teknoloji Felsefesi Başarı Sertifikası, Optiwisdom, Aralık 2026"
-  caption="**Optiwisdom** · 13 Aralık 2026 · Doğrulama ID: `d132ae3ab10e1c9e` — Yapay zekanın toplumsal, etik ve felsefi boyutları ile dijital dönüşüm üzerine başarı sertifikası."
+  caption="**Optiwisdom** · 13 Aralık 2026 · Doğrulama ID: [`d132ae3ab10e1c9e`](https://onkupon.com/tutor-certificate?cert_hash=d132ae3ab10e1c9e) — Yapay zekanın toplumsal, etik ve felsefi boyutları ile dijital dönüşüm üzerine başarı sertifikası."
   class="border border-neutral-200 dark:border-neutral-700 shadow-sm"
 >}}
 
@@ -96,7 +96,7 @@ Python ile nesne yönelimli programlama (OOP) ilkeleri ve yazılım tasarımı e
 {{< figure
   src="certificates/bootdev-object-oriented-programming-python.webp"
   alt="Sercan Tırnavalı - Learn Object Oriented Programming in Python Sertifikası, Boot.dev, Mart 2025"
-  caption="**Boot.dev** · 1 Mart 2025 · Doğrulama ID: `8ee514de-086b-4743-85a2-1c89925130c1` — Python ile nesne yönelimli programlama (OOP) ilkeleri ve yazılım tasarımı eğitimi."
+  caption="**Boot.dev** · 1 Mart 2025 · Doğrulama ID: [`8ee514de-086b-4743-85a2-1c89925130c1`](https://www.boot.dev/certificates/8ee514de-086b-4743-85a2-1c89925130c1) — Python ile nesne yönelimli programlama (OOP) ilkeleri ve yazılım tasarımı eğitimi."
   class="border border-neutral-200 dark:border-neutral-700 shadow-sm"
 >}}
 
@@ -107,7 +107,7 @@ Programlama temelleri, veri yapıları (`list`, `set`, `dict`), kontrol akışı
 {{< figure
   src="certificates/bootdev-introduction-to-python.webp"
   alt="Sercan Tırnavalı - Introduction to Python Course Sertifikası, Boot.dev, Şubat 2025"
-  caption="**Boot.dev** · 17 Şubat 2025 · Doğrulama ID: `0401676d-c9bb-4c4e-b373-d91e28ba0625` — Programlama temelleri, veri yapıları (list, set, dict), kontrol akışı, döngüler, istisnalar, fonksiyonlar ve hata ayıklama."
+  caption="**Boot.dev** · 17 Şubat 2025 · Doğrulama ID: [`0401676d-c9bb-4c4e-b373-d91e28ba0625`](https://www.boot.dev/certificates/0401676d-c9bb-4c4e-b373-d91e28ba0625) — Programlama temelleri, veri yapıları (list, set, dict), kontrol akışı, döngüler, istisnalar, fonksiyonlar ve hata ayıklama."
   class="border border-neutral-200 dark:border-neutral-700 shadow-sm"
 >}}
 
