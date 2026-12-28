@@ -1,23 +1,38 @@
 ---
 title: "Zero-Shot VLM mi, Alan-Özel HTR mi? Osmanlıca Rik’a Belgelerinde Surya 2.5 vs Vesaik Rika HTR v0.2.0-alpha"
 date: 2026-12-28
-description: "Osmanlı Türkçesi bilen doktor unvanlı uzmanlarca doğrulanmış 11 sayfa (445 satır) Oracle Ground Truth üzerinde zero-shot Surya 2.5 Q8_0 (CPU) ile Kraken tabanlı Vesaik Rika HTR v0.2.0-alpha modelinin karşılaştırmalı benchmark sonuçları."
-summary: "Eğitim sızıntısı olmayan 11 doğrulama sayfası (445 satır, 4.866 kelime) üzerinde zero-shot Surya 2.5 Q8_0 ile Kraken tabanlı deneysel Vesaik Rika HTR v0.2.0-alpha modelini aynı kırpımlarla kıyasladık: %59.63 vs %15.63 (%13.86 + KenLM) CER."
-tags: ["osmanlica", "htr", "ocr", "surya", "kraken", "benchmark", "vlm", "belge-yapay-zekasi"]
+lastmod: 2026-12-28
+description: "Osmanlı Türkçesi uzmanlarınca doğrulanan 11 sayfa (445 satır) Oracle GT üzerinde zero-shot Surya 2.5 Q8_0 ile Vesaik Rika HTR v0.2.0-alpha karşılaştırması."
+summary: "Eğitim sızıntısı olmayan 11 doğrulama sayfasında (445 satır, 4.866 kelime) zero-shot Surya 2.5 Q8_0 (CPU) ile Kraken tabanlı deneysel Vesaik Rika HTR v0.2.0-alpha modelini kıyasladık: %59.63 vs %15.63 (%13.86 + KenLM) CER."
+keywords: ["Osmanlıca OCR", "Osmanlıca HTR", "Rik'a el yazması tanıma", "Surya 2.5 benchmark", "Kraken HTR", "KenLM", "Vesaik Rika HTR", "Belge Yapay Zekası", "tarihi arşiv dijitalleştirme", "zero-shot VLM OCR"]
+tags: ["osmanlica", "htr", "ocr", "surya", "kraken", "kenlm", "benchmark", "vlm", "belge-yapay-zekasi"]
 categories: ["Yapay Zeka", "Arşiv Yönetimi"]
+images: ["/images/surya-benchmark/benchmark_overview.png"]
+showTableOfContents: true
 author: "tirnavali"
 ---
 
 {{< katex >}}
 
-{{< alert "circle-info" >}}
-**Kısa Sonuç (TL;DR):** Zero-shot **Surya 2.5 Q8_0** (CPU, `llama-server`), Osmanlıca Rik’a el yazmasında Kraken tabanlı CTC mimarisi kullanan deneysel **Vesaik Rika HTR v0.2.0-alpha** (*henüz production-ready değil*) modelimizin yerini alamaz. **Eğitim sızıntısı olmayan** birebir aynı **11 doğrulama sayfasında (445 satır · 4.866 kelime)** Surya 2.5:
+**Doğrudan yanıt:** Hayır — ince ayar (fine-tuning) yapılmamış **Surya 2.5 Q8_0** (CPU, `llama-server`), Osmanlıca Rik’a el yazması belgelerinde Kraken tabanlı CTC mimarisi kullanan deneysel **Vesaik Rika HTR v0.2.0-alpha** modelinin yerini alamaz. Osmanlı Türkçesi bilen doktor unvanlı uzmanlar tarafından doğrulanmış ve eğitim sızıntısı olmayan **11 doğrulama sayfası (445 satır · 4.866 kelime)** üzerinde Surya 2.5, normalize karakter hata oranında (**CER**) **%59.63** üretirken `Vesaik Rika HTR v0.2.0-alpha` greedy modda **%15.63**, `+ KenLM` dil modeliyle **%13.86** CER elde etti (**4.3× daha düşük hata**) ve CPU’da **3.3× daha hızlı** çalıştı (`794 ms/satır` vs `2.617 ms/satır`).
 
-- **Greedy’ye göre 3.8×**, **+ KenLM’e göre 4.3× daha yüksek karakter hatası** (`%59.63` vs `%15.63` / `%13.86` normalize CER) üretti.
-- **CPU’da 3.3× daha yavaş** çalıştı (`2.617 ms/satır` vs `794 ms/satır`).
-- **8 adet `<img>` görsel/logo halüsinasyonu**, **1 adet tekrar döngüsü** (`8.67 sn`), **1 adet LaTeX fizik denklemi** ve **91/445 satırda (%20.4) Urduca glif kayması** üretti.
-- Tüm uç değerler (9 satır) çıkarıldığında dahi **436 satırda `%55.97` CER** düzeyinde kaldı. Surya’nın `%20` CER altına inebildiği **yalnızca 2 satır**, el yazısı değil **matbu (basılı) başlık satırlarıdır**.
+{{< alert "circle-info" >}}
+**Öne Çıkan Bulgular (TL;DR):**
+
+- **Doğruluk (445 satır, Oracle GT):** `Vesaik Rika HTR v0.2.0-alpha + KenLM` **%13.86 CER / %48.76 WER**, `greedy` **%15.63 CER / %54.79 WER**, zero-shot `Surya 2.5 Q8_0` **%59.63 CER / %112.68 WER**.
+- **CPU Hızı (`Intel i7-10700`):** `Vesaik Rika HTR` **794.1 ms/satır** (`+17.4 ms` KenLM), `Surya 2.5 Q8_0` **2.617.4 ms/satır** (**3.3× yavaş**).
+- **Halüsinasyon ve dil kayması:** Surya **8 adet `<img>` görsel/logo halüsinasyonu**, **1 tekrar döngüsü** (`8.67 sn`), **1 LaTeX fizik denklemi** ve **91/445 satırda (%20.4) Urduca glif kayması** üretti.
+- **Uç değer duyarlılığı:** 9 uç değer çıkarıldığında dahi **436 satırda** Surya **%55.97 CER** düzeyinde kaldı; `%20` CER altına inebildiği **yalnızca 2 satır**, el yazısı değil **matbu (basılı) başlık satırlarıdır**.
 {{< /alert >}}
+
+| Parametre | Değer |
+|---|---|
+| **Test Türü** | Satır düzeyi Oracle Ground Truth (segmentasyon hatasız) |
+| **Veri Kümesi** | 11 doğrulama sayfası · 445 satır · 30.160 normalize karakter · 4.866 kelime |
+| **GT Doğrulaması** | Osmanlı Türkçesi bilen doktor unvanlı uzmanlar (PAGE-XML) |
+| **Eğitim Sızıntısı** | Yok (`seed = 42`, `90` eğitim / `16` doğrulama; 11 Arapça GT doğrulama sayfasının tamamı) |
+| **Ölçülen Sistemler** | `Vesaik Rika HTR v0.2.0-alpha` (`greedy` & `+ KenLM`, *henüz production-ready değil*) vs `Surya 2.5 Q8_0` |
+| **Donanım** | `Intel Core i7-10700` (CPU-only, `31.8 GB RAM`, Windows 11) |
 
 ## 1. Amaç ve Motivasyon
 
@@ -353,3 +368,33 @@ $$\text{CER} = \frac{\sum_i d_{\text{char}}(\hat{y}_i, y_i)}{\sum_i |y_i|} \time
 - **Sıradaki adımlar:**
   1. Mevcut hatta en yüksek getiriyi **satır segmentasyonunun iyileştirilmesi** ve **daha geniş/döneme duyarlı KenLM** sağlar.
   2. Surya 2.5 için bir sonraki deney **full-page modu** (ayrı Bölüm 2) ve/veya GPU üzerinde Osmanlıca Rik’a ile **fine-tuning** olmalıdır.
+
+İlgili yazılarım: [TBMM Dijital Arşiv Projesi: Teknik Mimari](/blog/tbmm-dijital-arsiv-teknik-mimari/) ve [Osmanlıca Rumi Takvimden Miladi Takvime Dönüşümün İncelikleri](/blog/rumi-miladi-takvim-donusumu/).
+
+---
+
+## 9. Sıkça Sorulan Sorular (SSS)
+
+### Surya 2.5 ince ayar yapmadan Osmanlıca Rik’a el yazmasını okuyabilir mi?
+
+Hayır. 11 doğrulama sayfasındaki 445 Oracle GT satırında zero-shot Surya 2.5 Q8_0 **%59.63 normalize CER** ve **%112.68 WER** üretti. Aynı kırpımlarda `Vesaik Rika HTR v0.2.0-alpha` greedy modda **%15.63 CER**, `+ KenLM` ile **%13.86 CER** elde etti. Surya’nın %20 CER altına inebildiği tek 2 satır el yazısı değil, matbu başlık satırlarıdır.
+
+### Surya 2.5 Osmanlıca Rik’a belgelerinde neden başarısız oldu?
+
+En belirgin üç neden alan uyumsuzluğudur: (1) **91/445 satırda (%20.4)** Rik’a el yazısını Urduca/Nastaliq sanarak Urduca glifler (`ہ`, `ے`, `ں`) üretmesi, (2) **75/445 satırda (%16.9)** kanonik dışı Arapça `ي/ك` ve **45 hatalı `گ`** üretip `ژ` harfinin tamamını (16/16) kaçırması ve (3) kısa/eğik satırlarda metin yerine **8 adet `<img>` logo/mühür/çizim halüsinasyonu** ile **1 LaTeX denklem** çıktısı vermesidir.
+
+### CPU üzerinde Vesaik Rika HTR v0.2.0-alpha, Surya 2.5’ten ne kadar hızlıdır?
+
+`Intel Core i7-10700` CPU üzerinde `Vesaik Rika HTR v0.2.0-alpha` ortalama **794.1 ms/satır** (KenLM ile yaklaşık **811.5 ms/satır**) hızında çalışırken, `Surya 2.5 Q8_0` (`llama-server`, 12 thread, `--parallel 1`) ortalama **2.617.4 ms/satır** (maksimum `8.670.8 ms`) sürdü. Yani alan-özel HTR modeli CPU’da **3.3× daha hızlıdır**.
+
+### KenLM dil modeli Osmanlıca HTR doğruluğunu ne kadar artırıyor?
+
+Birebir aynı 11 sayfa (445 satır, 4.866 kelime) üzerinde `beam_width = 16`, `alpha = 0.1`, `beta = 0.5` ayarlarıyla **KenLM**, `Vesaik Rika HTR v0.2.0-alpha` modelinin normalize CER değerini **%15.32’den %13.86’ya** (`-1.46` puan), normalize WER değerini ise **%54.26’dan %48.76’ya** (`-5.50` puan) düşürdü ve satır başına yalnızca **+17.4 ms** ek gecikme getirdi.
+
+### Benchmark’ta eğitim sızıntısı (data leakage) var mı ve Ground Truth nasıl doğrulandı?
+
+Hayır, eğitim sızıntısı yoktur. 106 sayfalık PAGE-XML koleksiyonu `seed = 42` ve `val_ratio = 0.15` ile **90 eğitim / 16 doğrulama** sayfasına ayrılmıştır; test edilen 11 Arapça GT sayfasının tamamı yalnızca doğrulama kümesindedir. Tüm Ground Truth transkripsiyonları **Osmanlı Türkçesi bilen doktor unvanlı uzmanlar** tarafından doğrulanmıştır.
+
+### Vesaik Rika HTR v0.2.0-alpha production-ready midir?
+
+Hayır. `Vesaik Rika HTR v0.2.0-alpha` (slug: `vesaik-rika-htr-0.2.0-alpha`), Kraken tabanlı CTC mimarisi kullanan **2. deneysel sürümdür** ve henüz *production-ready* değildir. SemVer’deki `MAJOR = 0` ve `-alpha` ön-sürüm etiketi, ilerleyen sürümlerde çıktı sözleşmesinin (`kaf_only=true → false` gibi) ve model ağırlıklarının değişeceğini açıkça belirtir.
