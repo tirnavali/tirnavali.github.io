@@ -185,8 +185,8 @@ $$\text{CER} = \frac{\sum_i d_{\text{char}}(\hat{y}_i, y_i)}{\sum_i |y_i|} \time
 | **`پ` (pe)** | 58 | **47** | 23 | Surya %60 oranında eksik üretti |
 | **`چ` (çim)** | 85 | **93** | 27 | Vesaik 8 fazla (`93/85`), Surya %68 eksik üretti |
 | **`ژ` (je)** | 16 | **13** | 0 | Surya 16 `ژ` harfinin **hiçbirini** üretemedi |
-| **`گ` (gef)** | 0 *(katlanmış)* | 0 | **45** | `kaf_only=true` gereği GT ve Vesaik `گ` harfini `ک` altında toplar; Surya’nın 45 `گ` üretiminin ne kadarının gerçek vs sahte olduğu katlanmamış GT olmadan ayrılamaz |
-| **`ڭ` (sağır kef)** | 0 *(katlanmış)* | 0 | 0 | `kaf_only=true` nedeniyle GT’de zorunlu olarak `0`; bu testte ayrı ölçülmedi |
+| **`گ` (gef)** | 0 *(indirgenmiş)* | 0 | **45** | `kaf_only=true` gereği GT ve Vesaik `گ` harfini `ک` harfine indirger; Surya’nın 45 `گ` üretiminin ne kadarının gerçek vs sahte olduğu indirgenmemiş (ham) GT olmadan ayrılamaz |
+| **`ڭ` (sağır kef)** | 0 *(indirgenmiş)* | 0 | 0 | `kaf_only=true` nedeniyle GT’de zorunlu olarak `0`; bu testte ayrı ölçülmedi |
 
 ---
 
@@ -377,7 +377,7 @@ Hayır. 11 doğrulama sayfasındaki 445 Oracle GT satırında zero-shot Surya 2.
 
 ### Surya 2.5 Osmanlıca Rik’a belgelerinde neden başarısız oldu?
 
-En belirgin üç neden alan uyumsuzluğu ve kırpım bağlamı eksikliğidir: (1) **91/445 satırda (%20,4)** Rik’a el yazısını Urduca/Nastaliq sanarak Urduca glifler (`ہ`, `ے`, `ں`) üretmesi, (2) **75/445 satırda (%16,9)** kanonik dışı Arapça `ي/ك` üretip `ژ` harfinin tamamını (16/16) kaçırması (`45` adet `گ` üretimi ise `kaf_only=true` nedeniyle katlanmamış GT olmadan ayrılamamaktadır) ve (3) kısa/çizgili satır kırpımlarında metin yerine **8 adet `<img>` logo/mühür/çizim halüsinasyonu** ile **1 LaTeX denklem** çıktısı vermesidir.
+En belirgin üç neden alan uyumsuzluğu ve kırpım bağlamı eksikliğidir: (1) **91/445 satırda (%20,4)** Rik’a el yazısını Urduca/Nastaliq sanarak Urduca glifler (`ہ`, `ے`, `ں`) üretmesi, (2) **75/445 satırda (%16,9)** kanonik dışı Arapça `ي/ك` üretip `ژ` harfinin tamamını (16/16) kaçırması (`45` adet `گ` üretimi ise `kaf_only=true` nedeniyle indirgenmemiş (ham) GT olmadan ayrılamamaktadır) ve (3) kısa/çizgili satır kırpımlarında metin yerine **8 adet `<img>` logo/mühür/çizim halüsinasyonu** ile **1 LaTeX denklem** çıktısı vermesidir.
 
 ### CPU üzerinde Vesaik Rika HTR v0.2.0-alpha, Surya 2.5’ten ne kadar hızlıdır?
 
