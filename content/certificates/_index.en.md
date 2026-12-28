@@ -1,6 +1,6 @@
 ---
 title: "Certificates"
-description: "Verified certifications earned by Sercan Tirnavali in Document AI (OCR, page layout, information extraction), generative AI, prompt engineering, Domain-Driven Design (DDD), Python, and Java backend development."
+description: "Verified certifications earned by Sercan Tirnavali in Document AI (OCR, page layout, information extraction), generative AI, prompt engineering, Domain-Driven Design (DDD), Git, Python, and Java backend development."
 lastmod: 2026-12-28
 showTableOfContents: true
 tags:
@@ -17,6 +17,8 @@ tags:
   - "ddd"
   - "software architecture"
   - "backend guru"
+  - "git"
+  - "version control"
   - "python"
   - "object oriented programming"
   - "boot.dev"
@@ -24,7 +26,7 @@ tags:
   - "upod"
 ---
 
-**Sercan Tirnavali** holds **8 verified professional certifications** spanning **Document AI (OCR, page layout analysis, and information extraction)**, **generative AI**, **prompt engineering**, **Domain-Driven Design (DDD)**, **Python (OOP)**, and **Java backend development**. Issued by Optiwisdom, Backend Guru, Boot.dev, and UPOD, each credential is listed below with its issuing organization, completion date, and verification ID. Click any certificate image to view it full size.
+**Sercan Tirnavali** holds **9 verified professional certifications** spanning **Document AI (OCR, page layout analysis, and information extraction)**, **generative AI**, **prompt engineering**, **Domain-Driven Design (DDD)**, **Git version control**, **Python (OOP)**, and **Java backend development**. Issued by Optiwisdom, Backend Guru, Boot.dev, and UPOD, each credential is listed below with its issuing organization, completion date, and verification ID. Click any certificate image to view it full size.
 
 ---
 
@@ -38,6 +40,7 @@ tags:
 | Artificial Intelligence, Digitalization, and Philosophy of Technology | Optiwisdom | December 13, 2026 | AI Ethics & Philosophy | [`d132ae3ab10e1c9e`](https://onkupon.com/tutor-certificate?cert_hash=d132ae3ab10e1c9e) |
 | Domain-Driven Design (26 hours) | Backend Guru | December 2026 | Software Architecture & DDD | [`BG-EHX8-Y6VN`](https://app.backendguru.com/c/BG-EHX8-Y6VN?lang=en) |
 | Learn Object Oriented Programming in Python | Boot.dev | March 1, 2025 | Python & OOP | [`8ee514de-086b-4743-85a2-1c89925130c1`](https://www.boot.dev/certificates/8ee514de-086b-4743-85a2-1c89925130c1) |
+| Learn Git | Boot.dev | February 21, 2025 | Git & Version Control | [`0b0f4e6d-8785-4fbd-8497-2848c454bc75`](https://www.boot.dev/certificates/0b0f4e6d-8785-4fbd-8497-2848c454bc75) |
 | Introduction to Python Course | Boot.dev | February 17, 2025 | Python Fundamentals | [`0401676d-c9bb-4c4e-b373-d91e28ba0625`](https://www.boot.dev/certificates/0401676d-c9bb-4c4e-b373-d91e28ba0625) |
 | Java Backend Developer (211 hours) | UPOD / Digital Future Community | August 2024 | Java Backend | Program Completion Certificate |
 
@@ -113,6 +116,17 @@ Training certificate on object-oriented programming (OOP) principles and softwar
   class="border border-neutral-200 dark:border-neutral-700 shadow-sm"
 >}}
 
+### Learn Git
+
+Certificate of completion covering the Git distributed version control system, branching, merging, rebasing, and collaborative development workflows.
+
+{{< figure
+  src="certificates/bootdev-learn-git.webp"
+  alt="Sercan Tirnavali - Learn Git Certificate, Boot.dev, February 2025"
+  caption="**Boot.dev** · February 21, 2025 · Verification ID: [`0b0f4e6d-8785-4fbd-8497-2848c454bc75`](https://www.boot.dev/certificates/0b0f4e6d-8785-4fbd-8497-2848c454bc75) — Distributed version control with Git, branching, merging, and commit history management."
+  class="border border-neutral-200 dark:border-neutral-700 shadow-sm"
+>}}
+
 ### Introduction to Python Course
 
 Training certificate covering programming fundamentals, data structures (`list`, `set`, `dict`), control flow, exceptions, and debugging.
@@ -149,7 +163,7 @@ Issued by Optiwisdom on December 27, 2026, this credential can be verified direc
 
 ### What software development certifications does Sercan Tirnavali hold?
 
-In software engineering, Sercan Tirnavali holds a 26-hour **Domain-Driven Design** certificate from Backend Guru (December 2026, verification ID: [`BG-EHX8-Y6VN`](https://app.backendguru.com/c/BG-EHX8-Y6VN?lang=en)), **Learn Object Oriented Programming in Python** (March 1, 2025) and **Introduction to Python Course** (February 17, 2025) from Boot.dev, as well as a 211-hour **Java Backend Developer** certificate from UPOD / Digital Future Community (August 2024).
+In software engineering, Sercan Tirnavali holds a 26-hour **Domain-Driven Design** certificate from Backend Guru (December 2026, verification ID: [`BG-EHX8-Y6VN`](https://app.backendguru.com/c/BG-EHX8-Y6VN?lang=en)), **Learn Object Oriented Programming in Python** (March 1, 2025), **Learn Git** (February 21, 2025), and **Introduction to Python Course** (February 17, 2025) from Boot.dev, as well as a 211-hour **Java Backend Developer** certificate from UPOD / Digital Future Community (August 2024).
 
 ---
 

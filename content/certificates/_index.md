@@ -1,6 +1,6 @@
 ---
 title: "Sertifikalar"
-description: "Sercan Tırnavalı'nın belge yapay zekâsı (OCR, sayfa düzeni, bilgi çıkarımı), üretken yapay zeka, prompt engineering, Domain-Driven Design (DDD), Python ve Java backend alanlarındaki doğrulanabilir sertifikaları."
+description: "Sercan Tırnavalı'nın belge yapay zekâsı (OCR, sayfa düzeni, bilgi çıkarımı), üretken yapay zeka, prompt engineering, Domain-Driven Design (DDD), Git, Python ve Java backend alanlarındaki doğrulanabilir sertifikaları."
 lastmod: 2026-12-28
 showTableOfContents: true
 tags:
@@ -20,6 +20,8 @@ tags:
   - "ddd"
   - "yazılım mimarisi"
   - "backend guru"
+  - "git"
+  - "sürüm kontrolü"
   - "python"
   - "oop"
   - "boot.dev"
@@ -27,7 +29,7 @@ tags:
   - "upod"
 ---
 
-**Sercan Tırnavalı**; **Belge Yapay Zekâsı (OCR, sayfa düzeni analizi ve bilgi çıkarımı)**, **üretken yapay zeka**, **prompt engineering**, **Domain-Driven Design (DDD)**, **Python (OOP)** ve **Java backend geliştirme** alanlarında doğrulanabilir **8 profesyonel sertifikaya** sahiptir. Optiwisdom, Backend Guru, Boot.dev ve UPOD tarafından verilen tüm sertifikalar aşağıda kurum, tarih ve doğrulama kimlikleriyle birlikte yer almaktadır. Görsellere tıklayarak belgeleri tam boyutta inceleyebilirsiniz.
+**Sercan Tırnavalı**; **Belge Yapay Zekâsı (OCR, sayfa düzeni analizi ve bilgi çıkarımı)**, **üretken yapay zeka**, **prompt engineering**, **Domain-Driven Design (DDD)**, **Git sürüm kontrolü**, **Python (OOP)** ve **Java backend geliştirme** alanlarında doğrulanabilir **9 profesyonel sertifikaya** sahiptir. Optiwisdom, Backend Guru, Boot.dev ve UPOD tarafından verilen tüm sertifikalar aşağıda kurum, tarih ve doğrulama kimlikleriyle birlikte yer almaktadır. Görsellere tıklayarak belgeleri tam boyutta inceleyebilirsiniz.
 
 ---
 
@@ -41,6 +43,7 @@ tags:
 | Yapay Zeka, Dijitalleşme ve Teknoloji Felsefesi | Optiwisdom | 13 Aralık 2026 | Yapay Zeka Etiği & Felsefesi | [`d132ae3ab10e1c9e`](https://onkupon.com/tutor-certificate?cert_hash=d132ae3ab10e1c9e) |
 | Domain-Driven Design (26 saat) | Backend Guru | Aralık 2026 | Yazılım Mimarisi & DDD | [`BG-EHX8-Y6VN`](https://app.backendguru.com/c/BG-EHX8-Y6VN?lang=en) |
 | Learn Object Oriented Programming in Python | Boot.dev | 1 Mart 2025 | Python & OOP | [`8ee514de-086b-4743-85a2-1c89925130c1`](https://www.boot.dev/certificates/8ee514de-086b-4743-85a2-1c89925130c1) |
+| Learn Git | Boot.dev | 21 Şubat 2025 | Git & Sürüm Kontrolü | [`0b0f4e6d-8785-4fbd-8497-2848c454bc75`](https://www.boot.dev/certificates/0b0f4e6d-8785-4fbd-8497-2848c454bc75) |
 | Introduction to Python Course | Boot.dev | 17 Şubat 2025 | Python Temelleri | [`0401676d-c9bb-4c4e-b373-d91e28ba0625`](https://www.boot.dev/certificates/0401676d-c9bb-4c4e-b373-d91e28ba0625) |
 | Java Backend Developer (211 saat) | UPOD / Dijital Gelecek Topluluğu | Ağustos 2024 | Java Backend | Eğitim Tamamlama Belgesi |
 
@@ -116,6 +119,17 @@ Python ile nesne yönelimli programlama (OOP) ilkeleri ve yazılım tasarımı e
   class="border border-neutral-200 dark:border-neutral-700 shadow-sm"
 >}}
 
+### Learn Git
+
+Git dağıtık sürüm kontrol sistemi, dal (branch) yönetimi, birleştirme (merge/rebase) ve iş birliği iş akışları üzerine tamamlama sertifikası.
+
+{{< figure
+  src="certificates/bootdev-learn-git.webp"
+  alt="Sercan Tırnavalı - Learn Git Sertifikası, Boot.dev, Şubat 2025"
+  caption="**Boot.dev** · 21 Şubat 2025 · Doğrulama ID: [`0b0f4e6d-8785-4fbd-8497-2848c454bc75`](https://www.boot.dev/certificates/0b0f4e6d-8785-4fbd-8497-2848c454bc75) — Git sürüm kontrolü, dallanma (branching), birleştirme ve sürüm geçmişi yönetimi eğitimi."
+  class="border border-neutral-200 dark:border-neutral-700 shadow-sm"
+>}}
+
 ### Introduction to Python Course
 
 Programlama temelleri, veri yapıları (`list`, `set`, `dict`), kontrol akışı, istisnalar ve hata ayıklama eğitimi sertifikası.
@@ -152,7 +166,7 @@ Optiwisdom tarafından 27 Aralık 2026 tarihinde verilen bu sertifika, `a346c41e
 
 ### Sercan Tırnavalı'nın yazılım geliştirme alanındaki sertifikaları nelerdir?
 
-Yazılım geliştirme alanında Backend Guru tarafından verilen 26 saatlik **Domain-Driven Design** sertifikası (Aralık 2026, doğrulama ID: [`BG-EHX8-Y6VN`](https://app.backendguru.com/c/BG-EHX8-Y6VN?lang=en)), Boot.dev tarafından verilen **Learn Object Oriented Programming in Python** (1 Mart 2025) ve **Introduction to Python Course** (17 Şubat 2025) sertifikaları ile UPOD / Dijital Gelecek Topluluğu'ndan alınan 211 saatlik **Java Backend Developer** sertifikası bulunmaktadır.
+Yazılım geliştirme alanında Backend Guru tarafından verilen 26 saatlik **Domain-Driven Design** sertifikası (Aralık 2026, doğrulama ID: [`BG-EHX8-Y6VN`](https://app.backendguru.com/c/BG-EHX8-Y6VN?lang=en)), Boot.dev tarafından verilen **Learn Object Oriented Programming in Python** (1 Mart 2025), **Learn Git** (21 Şubat 2025) ve **Introduction to Python Course** (17 Şubat 2025) sertifikaları ile UPOD / Dijital Gelecek Topluluğu'ndan alınan 211 saatlik **Java Backend Developer** sertifikası bulunmaktadır.
 
 ---
 
