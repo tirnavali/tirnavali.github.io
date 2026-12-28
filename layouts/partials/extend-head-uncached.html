@@ -30,6 +30,9 @@
   ],
   "knowsAbout": [
     "Retrieval-Augmented Generation (RAG)",
+    "Document AI",
+    "Optical Character Recognition (OCR)",
+    "Information Extraction",
     "Generative AI",
     "Prompt Engineering",
     "Information Retrieval",
@@ -55,79 +58,134 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "ItemList",
-  "name": {{ if eq .Lang "en" }}"Certificates - Sercan Tirnavali"{{ else }}"Sertifikalar - Sercan Tırnavalı"{{ end }},
-  "itemListElement": [
+  "@graph": [
     {
-      "@type": "ListItem",
-      "position": 1,
-      "item": {
-        "@type": "EducationalOccupationalCredential",
-        "name": {{ if eq .Lang "en" }}"Generative AI"{{ else }}"Üretken Yapay Zeka (Generative AI)"{{ end }},
-        "credentialCategory": "Certificate",
-        "identifier": "a6223cb0d9202ff2",
-        "dateCreated": "2026-12-13",
-        "recognizedBy": { "@type": "Organization", "name": "Optiwisdom" }
-      }
+      "@type": "ItemList",
+      "name": {{ if eq .Lang "en" }}"Certificates - Sercan Tirnavali"{{ else }}"Sertifikalar - Sercan Tırnavalı"{{ end }},
+      "description": {{ if eq .Lang "en" }}"Verified professional certifications earned by Sercan Tirnavali in Document AI (OCR, page layout, information extraction), generative AI, prompt engineering, Python, and Java backend development."{{ else }}"Sercan Tırnavalı'nın belge yapay zekâsı (OCR, sayfa düzeni, bilgi çıkarımı), üretken yapay zeka, prompt engineering, Python ve Java backend alanlarındaki doğrulanabilir sertifikaları."{{ end }},
+      "numberOfItems": 7,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@type": "EducationalOccupationalCredential",
+            "name": {{ if eq .Lang "en" }}"Document AI: OCR, Page Layout, and Information Extraction"{{ else }}"Belge Yapay Zekâsı: OCR, Sayfa Düzeni ve Bilgi Çıkarımı"{{ end }},
+            "description": {{ if eq .Lang "en" }}"Certification exam covering optical character recognition (OCR), document page layout analysis, and structured information extraction."{{ else }}"Optik karakter tanıma (OCR), belge sayfa düzeni analizi ve yapılandırılmış bilgi çıkarımı sertifika sınavı başarı belgesi."{{ end }},
+            "credentialCategory": "Certificate",
+            "identifier": "a346c41e0b4c692b",
+            "url": "https://onkupon.com/tutor-certificate?cert_hash=a346c41e0b4c692b",
+            "dateCreated": "2026-12-27",
+            "about": [
+              "Document AI",
+              "Optical Character Recognition (OCR)",
+              "Page Layout Analysis",
+              "Information Extraction"
+            ],
+            "recognizedBy": { "@type": "Organization", "name": "Optiwisdom" }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@type": "EducationalOccupationalCredential",
+            "name": {{ if eq .Lang "en" }}"Generative AI"{{ else }}"Üretken Yapay Zeka (Generative AI)"{{ end }},
+            "credentialCategory": "Certificate",
+            "identifier": "a6223cb0d9202ff2",
+            "dateCreated": "2026-12-13",
+            "recognizedBy": { "@type": "Organization", "name": "Optiwisdom" }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "item": {
+            "@type": "EducationalOccupationalCredential",
+            "name": {{ if eq .Lang "en" }}"Prompt Engineering"{{ else }}"Prompt Engineering (İstem Mühendisliği)"{{ end }},
+            "credentialCategory": "Certificate",
+            "identifier": "80c1d10d0928b7c7",
+            "dateCreated": "2026-12-13",
+            "recognizedBy": { "@type": "Organization", "name": "Optiwisdom" }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "item": {
+            "@type": "EducationalOccupationalCredential",
+            "name": {{ if eq .Lang "en" }}"Artificial Intelligence, Digitalization, and Philosophy of Technology"{{ else }}"Yapay Zeka, Dijitalleşme ve Teknoloji Felsefesi"{{ end }},
+            "credentialCategory": "Certificate",
+            "identifier": "d132ae3ab10e1c9e",
+            "dateCreated": "2026-12-13",
+            "recognizedBy": { "@type": "Organization", "name": "Optiwisdom" }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "item": {
+            "@type": "EducationalOccupationalCredential",
+            "name": "Learn Object Oriented Programming in Python",
+            "credentialCategory": "Certificate",
+            "identifier": "8ee514de-086b-4743-85a2-1c89925130c1",
+            "dateCreated": "2025-03-01",
+            "recognizedBy": { "@type": "Organization", "name": "Boot.dev" }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "item": {
+            "@type": "EducationalOccupationalCredential",
+            "name": "Introduction to Python Course",
+            "credentialCategory": "Certificate",
+            "identifier": "0401676d-c9bb-4c4e-b373-d91e28ba0625",
+            "dateCreated": "2025-02-17",
+            "recognizedBy": { "@type": "Organization", "name": "Boot.dev" }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 7,
+          "item": {
+            "@type": "EducationalOccupationalCredential",
+            "name": "Java Backend Developer (211 hours)",
+            "credentialCategory": "Certificate",
+            "dateCreated": "2024-08",
+            "recognizedBy": { "@type": "Organization", "name": "UPOD / Dijital Gelecek Topluluğu" }
+          }
+        }
+      ]
     },
     {
-      "@type": "ListItem",
-      "position": 2,
-      "item": {
-        "@type": "EducationalOccupationalCredential",
-        "name": {{ if eq .Lang "en" }}"Prompt Engineering"{{ else }}"Prompt Engineering (İstem Mühendisliği)"{{ end }},
-        "credentialCategory": "Certificate",
-        "identifier": "80c1d10d0928b7c7",
-        "dateCreated": "2026-12-13",
-        "recognizedBy": { "@type": "Organization", "name": "Optiwisdom" }
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 3,
-      "item": {
-        "@type": "EducationalOccupationalCredential",
-        "name": {{ if eq .Lang "en" }}"Artificial Intelligence, Digitalization, and Philosophy of Technology"{{ else }}"Yapay Zeka, Dijitalleşme ve Teknoloji Felsefesi"{{ end }},
-        "credentialCategory": "Certificate",
-        "identifier": "d132ae3ab10e1c9e",
-        "dateCreated": "2026-12-13",
-        "recognizedBy": { "@type": "Organization", "name": "Optiwisdom" }
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 4,
-      "item": {
-        "@type": "EducationalOccupationalCredential",
-        "name": "Learn Object Oriented Programming in Python",
-        "credentialCategory": "Certificate",
-        "identifier": "8ee514de-086b-4743-85a2-1c89925130c1",
-        "dateCreated": "2025-03-01",
-        "recognizedBy": { "@type": "Organization", "name": "Boot.dev" }
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 5,
-      "item": {
-        "@type": "EducationalOccupationalCredential",
-        "name": "Introduction to Python Course",
-        "credentialCategory": "Certificate",
-        "identifier": "0401676d-c9bb-4c4e-b373-d91e28ba0625",
-        "dateCreated": "2025-02-17",
-        "recognizedBy": { "@type": "Organization", "name": "Boot.dev" }
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 6,
-      "item": {
-        "@type": "EducationalOccupationalCredential",
-        "name": "Java Backend Developer (211 hours)",
-        "credentialCategory": "Certificate",
-        "dateCreated": "2024-08",
-        "recognizedBy": { "@type": "Organization", "name": "UPOD / Dijital Gelecek Topluluğu" }
-      }
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": {{ if eq .Lang "en" }}"What certifications does Sercan Tirnavali hold in AI and Document AI?"{{ else }}"Sercan Tırnavalı'nın yapay zeka ve belge işleme alanındaki sertifikaları nelerdir?"{{ end }},
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": {{ if eq .Lang "en" }}"Sercan Tirnavali holds four Optiwisdom AI certifications: Document AI: OCR, Page Layout, and Information Extraction (December 27, 2026), Generative AI (December 13, 2026), Prompt Engineering (December 13, 2026), and Artificial Intelligence, Digitalization, and Philosophy of Technology (December 13, 2026)."{{ else }}"Sercan Tırnavalı; Optiwisdom tarafından verilen Belge Yapay Zekâsı: OCR, Sayfa Düzeni ve Bilgi Çıkarımı (27 Aralık 2026), Üretken Yapay Zeka (Generative AI) (13 Aralık 2026), Prompt Engineering (İstem Mühendisliği) (13 Aralık 2026) ve Yapay Zeka, Dijitalleşme ve Teknoloji Felsefesi (13 Aralık 2026) sertifikalarına sahiptir."{{ end }}
+          }
+        },
+        {
+          "@type": "Question",
+          "name": {{ if eq .Lang "en" }}"How can the Document AI: OCR, Page Layout, and Information Extraction certificate be verified?"{{ else }}"Belge Yapay Zekâsı (OCR, Sayfa Düzeni ve Bilgi Çıkarımı) sertifikası nasıl doğrulanır?"{{ end }},
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": {{ if eq .Lang "en" }}"Issued by Optiwisdom on December 27, 2026, this credential can be verified directly using verification ID a346c41e0b4c692b or via https://onkupon.com/tutor-certificate?cert_hash=a346c41e0b4c692b."{{ else }}"Optiwisdom tarafından 27 Aralık 2026 tarihinde verilen bu sertifika, a346c41e0b4c692b doğrulama kodu veya https://onkupon.com/tutor-certificate?cert_hash=a346c41e0b4c692b adresi üzerinden doğrudan doğrulanabilir."{{ end }}
+          }
+        },
+        {
+          "@type": "Question",
+          "name": {{ if eq .Lang "en" }}"What software development certifications does Sercan Tirnavali hold?"{{ else }}"Sercan Tırnavalı'nın yazılım geliştirme alanındaki sertifikaları nelerdir?"{{ end }},
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": {{ if eq .Lang "en" }}"In software engineering, Sercan Tirnavali holds Learn Object Oriented Programming in Python (March 1, 2025) and Introduction to Python Course (February 17, 2025) from Boot.dev, as well as a 211-hour Java Backend Developer certificate from UPOD / Digital Future Community (August 2024)."{{ else }}"Yazılım geliştirme alanında Boot.dev tarafından verilen Learn Object Oriented Programming in Python (1 Mart 2025) ve Introduction to Python Course (17 Şubat 2025) sertifikaları ile UPOD / Dijital Gelecek Topluluğu'ndan alınan 211 saatlik Java Backend Developer sertifikası bulunmaktadır."{{ end }}
+          }
+        }
+      ]
     }
   ]
 }

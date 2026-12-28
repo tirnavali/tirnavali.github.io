@@ -1,9 +1,15 @@
 ---
 title: "Sertifikalar"
-description: "Sercan Tırnavalı'nın yapay zeka, üretken yapay zeka, prompt engineering, Python ve Java backend geliştirme alanlarındaki sertifikaları ve başarı belgeleri."
-lastmod: 2026-12-19
+description: "Sercan Tırnavalı'nın belge yapay zekâsı (OCR, sayfa düzeni, bilgi çıkarımı), üretken yapay zeka, prompt engineering, Python ve Java backend alanlarındaki doğrulanabilir sertifikaları."
+lastmod: 2026-12-27
+showTableOfContents: true
 tags:
   - "sertifikalar"
+  - "belge yapay zekası"
+  - "document ai"
+  - "ocr"
+  - "sayfa düzeni analizi"
+  - "bilgi çıkarımı"
   - "yapay zeka"
   - "üretken yapay zeka"
   - "generative ai"
@@ -17,13 +23,40 @@ tags:
   - "upod"
 ---
 
-Aldığım profesyonel sertifikalar, doğrulama kodları ve tamamladığım eğitim programları. Görsellere tıklayarak tam boyutta inceleyebilirsiniz.
+**Sercan Tırnavalı**; **Belge Yapay Zekâsı (OCR, sayfa düzeni analizi ve bilgi çıkarımı)**, **üretken yapay zeka**, **prompt engineering**, **Python (OOP)** ve **Java backend geliştirme** alanlarında doğrulanabilir **7 profesyonel sertifikaya** sahiptir. Optiwisdom, Boot.dev ve UPOD tarafından verilen tüm sertifikalar aşağıda kurum, tarih ve doğrulama kimlikleriyle birlikte yer almaktadır. Görsellere tıklayarak belgeleri tam boyutta inceleyebilirsiniz.
 
 ---
 
-## Yapay Zeka & Veri Bilimi
+## Sertifika Özeti
+
+| Sertifika | Kurum | Tarih | Alan | Doğrulama |
+|---|---|---|---|---|
+| Belge Yapay Zekâsı: OCR, Sayfa Düzeni ve Bilgi Çıkarımı | Optiwisdom | 27 Aralık 2026 | Belge Yapay Zekâsı & OCR | [`a346c41e0b4c692b`](https://onkupon.com/tutor-certificate?cert_hash=a346c41e0b4c692b) |
+| Üretken Yapay Zeka (Generative AI) | Optiwisdom | 13 Aralık 2026 | Üretken Yapay Zeka | `a6223cb0d9202ff2` |
+| Prompt Engineering (İstem Mühendisliği) | Optiwisdom | 13 Aralık 2026 | İstem Mühendisliği | `80c1d10d0928b7c7` |
+| Yapay Zeka, Dijitalleşme ve Teknoloji Felsefesi | Optiwisdom | 13 Aralık 2026 | Yapay Zeka Etiği & Felsefesi | `d132ae3ab10e1c9e` |
+| Learn Object Oriented Programming in Python | Boot.dev | 1 Mart 2025 | Python & OOP | `8ee514de-086b-4743-85a2-1c89925130c1` |
+| Introduction to Python Course | Boot.dev | 17 Şubat 2025 | Python Temelleri | `0401676d-c9bb-4c4e-b373-d91e28ba0625` |
+| Java Backend Developer (211 saat) | UPOD / Dijital Gelecek Topluluğu | Ağustos 2024 | Java Backend | Eğitim Tamamlama Belgesi |
+
+---
+
+## Yapay Zeka, Belge Yapay Zekâsı & Veri Bilimi
+
+### Belge Yapay Zekâsı: OCR, Sayfa Düzeni ve Bilgi Çıkarımı
+
+Optik karakter tanıma (OCR), belge sayfa düzeni analizi (layout analysis) ve yapılandırılmış bilgi çıkarımı (information extraction) süreçlerini kapsayan sertifika sınavı başarı belgesi.
+
+{{< figure
+  src="certificates/optiwisdom-belge-yapay-zekasi-ocr-sayfa-duzeni-bilgi-cikarimi.webp"
+  alt="Sercan Tırnavalı - Belge Yapay Zekâsı: OCR, Sayfa Düzeni ve Bilgi Çıkarımı Başarı Sertifikası, Optiwisdom, 27 Aralık 2026"
+  caption="**Optiwisdom** · 27 Aralık 2026 · Doğrulama ID: [`a346c41e0b4c692b`](https://onkupon.com/tutor-certificate?cert_hash=a346c41e0b4c692b) — Belge yapay zekâsı, OCR, sayfa düzeni tanıma ve belgelerden yapılandırılmış bilgi çıkarımı üzerine başarı sertifikası."
+  class="border border-neutral-200 dark:border-neutral-700 shadow-sm"
+>}}
 
 ### Üretken Yapay Zeka (Generative AI)
+
+Büyük dil modelleri (LLM) ve üretken yapay zeka temelleri üzerine başarı sertifikası.
 
 {{< figure
   src="certificates/optiwisdom-uretken-yapay-zeka-generative-ai.webp"
@@ -34,6 +67,8 @@ Aldığım profesyonel sertifikalar, doğrulama kodları ve tamamladığım eği
 
 ### Prompt Engineering (İstem Mühendisliği)
 
+Etkili istem tasarımı ve yapay zeka modelleriyle yapılandırılmış iletişim üzerine başarı sertifikası.
+
 {{< figure
   src="certificates/optiwisdom-prompt-engineering-istem-muhendisligi.webp"
   alt="Sercan Tırnavalı - Prompt Engineering (İstem Mühendisliği) Başarı Sertifikası, Optiwisdom, Aralık 2026"
@@ -42,6 +77,8 @@ Aldığım profesyonel sertifikalar, doğrulama kodları ve tamamladığım eği
 >}}
 
 ### Yapay Zeka, Dijitalleşme ve Teknoloji Felsefesi
+
+Yapay zekanın toplumsal, etik ve felsefi boyutları ile dijital dönüşüm üzerine başarı sertifikası.
 
 {{< figure
   src="certificates/optiwisdom-yapay-zeka-dijitallesme-teknoloji-felsefesi.webp"
@@ -54,6 +91,8 @@ Aldığım profesyonel sertifikalar, doğrulama kodları ve tamamladığım eği
 
 ### Learn Object Oriented Programming in Python
 
+Python ile nesne yönelimli programlama (OOP) ilkeleri ve yazılım tasarımı eğitimi sertifikası.
+
 {{< figure
   src="certificates/bootdev-object-oriented-programming-python.webp"
   alt="Sercan Tırnavalı - Learn Object Oriented Programming in Python Sertifikası, Boot.dev, Mart 2025"
@@ -62,6 +101,8 @@ Aldığım profesyonel sertifikalar, doğrulama kodları ve tamamladığım eği
 >}}
 
 ### Introduction to Python Course
+
+Programlama temelleri, veri yapıları (`list`, `set`, `dict`), kontrol akışı, istisnalar ve hata ayıklama eğitimi sertifikası.
 
 {{< figure
   src="certificates/bootdev-introduction-to-python.webp"
@@ -72,6 +113,8 @@ Aldığım profesyonel sertifikalar, doğrulama kodları ve tamamladığım eği
 
 ### Java Backend Developer (211 saat)
 
+211 saatlik kapsamlı Java Backend geliştirme eğitim programı başarı sertifikası.
+
 {{< figure
   src="certificates/upod-java-backend-developer-211-saat.webp"
   alt="Sercan Tırnavalı - Java Backend Developer Başarı Sertifikası, UPOD Dijital Gelecek Topluluğu, Ağustos 2024"
@@ -79,6 +122,21 @@ Aldığım profesyonel sertifikalar, doğrulama kodları ve tamamladığım eği
   class="border border-neutral-200 dark:border-neutral-700 shadow-sm"
 >}}
 
+---
+
+## Sıkça Sorulan Sorular
+
+### Sercan Tırnavalı'nın yapay zeka ve belge işleme alanındaki sertifikaları nelerdir?
+
+Sercan Tırnavalı; Optiwisdom tarafından verilen **Belge Yapay Zekâsı: OCR, Sayfa Düzeni ve Bilgi Çıkarımı** (27 Aralık 2026), **Üretken Yapay Zeka (Generative AI)** (13 Aralık 2026), **Prompt Engineering (İstem Mühendisliği)** (13 Aralık 2026) ve **Yapay Zeka, Dijitalleşme ve Teknoloji Felsefesi** (13 Aralık 2026) sertifikalarına sahiptir.
+
+### Belge Yapay Zekâsı (OCR, Sayfa Düzeni ve Bilgi Çıkarımı) sertifikası nasıl doğrulanır?
+
+Optiwisdom tarafından 27 Aralık 2026 tarihinde verilen bu sertifika, `a346c41e0b4c692b` doğrulama kodu veya [resmi sertifika doğrulama bağlantısı](https://onkupon.com/tutor-certificate?cert_hash=a346c41e0b4c692b) üzerinden doğrudan doğrulanabilir.
+
+### Sercan Tırnavalı'nın yazılım geliştirme alanındaki sertifikaları nelerdir?
+
+Yazılım geliştirme alanında Boot.dev tarafından verilen **Learn Object Oriented Programming in Python** (1 Mart 2025) ve **Introduction to Python Course** (17 Şubat 2025) sertifikaları ile UPOD / Dijital Gelecek Topluluğu'ndan alınan 211 saatlik **Java Backend Developer** sertifikası bulunmaktadır.
 
 ---
 

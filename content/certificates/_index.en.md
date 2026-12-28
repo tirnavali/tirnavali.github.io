@@ -1,9 +1,14 @@
 ---
 title: "Certificates"
-description: "Professional certifications earned by Sercan Tirnavali in generative AI, prompt engineering, Python, OOP, and Java backend development."
-lastmod: 2026-12-19
+description: "Verified certifications earned by Sercan Tirnavali in Document AI (OCR, page layout, information extraction), generative AI, prompt engineering, Python, and Java backend development."
+lastmod: 2026-12-27
+showTableOfContents: true
 tags:
   - "certificates"
+  - "document ai"
+  - "ocr"
+  - "page layout analysis"
+  - "information extraction"
   - "artificial intelligence"
   - "generative ai"
   - "prompt engineering"
@@ -15,13 +20,40 @@ tags:
   - "upod"
 ---
 
-Professional certifications, verification IDs, and completed training programs. Click any image to view it full size.
+**Sercan Tirnavali** holds **7 verified professional certifications** spanning **Document AI (OCR, page layout analysis, and information extraction)**, **generative AI**, **prompt engineering**, **Python (OOP)**, and **Java backend development**. Issued by Optiwisdom, Boot.dev, and UPOD, each credential is listed below with its issuing organization, completion date, and verification ID. Click any certificate image to view it full size.
 
 ---
 
-## AI & Data Science
+## Certification Summary
+
+| Certificate | Issuer | Date | Domain | Verification |
+|---|---|---|---|---|
+| Document AI: OCR, Page Layout, and Information Extraction | Optiwisdom | December 27, 2026 | Document AI & OCR | [`a346c41e0b4c692b`](https://onkupon.com/tutor-certificate?cert_hash=a346c41e0b4c692b) |
+| Generative AI | Optiwisdom | December 13, 2026 | Generative AI | `a6223cb0d9202ff2` |
+| Prompt Engineering | Optiwisdom | December 13, 2026 | Prompt Engineering | `80c1d10d0928b7c7` |
+| Artificial Intelligence, Digitalization, and Philosophy of Technology | Optiwisdom | December 13, 2026 | AI Ethics & Philosophy | `d132ae3ab10e1c9e` |
+| Learn Object Oriented Programming in Python | Boot.dev | March 1, 2025 | Python & OOP | `8ee514de-086b-4743-85a2-1c89925130c1` |
+| Introduction to Python Course | Boot.dev | February 17, 2025 | Python Fundamentals | `0401676d-c9bb-4c4e-b373-d91e28ba0625` |
+| Java Backend Developer (211 hours) | UPOD / Digital Future Community | August 2024 | Java Backend | Program Completion Certificate |
+
+---
+
+## AI, Document AI & Data Science
+
+### Document AI: OCR, Page Layout, and Information Extraction
+
+Certification exam credential covering optical character recognition (OCR), document page layout analysis, and structured information extraction workflows (*Belge Yapay Zekâsı: OCR, Sayfa Düzeni ve Bilgi Çıkarımı*).
+
+{{< figure
+  src="certificates/optiwisdom-belge-yapay-zekasi-ocr-sayfa-duzeni-bilgi-cikarimi.webp"
+  alt="Sercan Tirnavali - Document AI: OCR, Page Layout, and Information Extraction Certificate of Achievement, Optiwisdom, December 27, 2026"
+  caption="**Optiwisdom** · December 27, 2026 · Verification ID: [`a346c41e0b4c692b`](https://onkupon.com/tutor-certificate?cert_hash=a346c41e0b4c692b) — Certificate of achievement in Document AI, OCR, page layout recognition, and structured information extraction from documents."
+  class="border border-neutral-200 dark:border-neutral-700 shadow-sm"
+>}}
 
 ### Generative AI
+
+Certificate of achievement covering large language models (LLMs) and generative AI fundamentals.
 
 {{< figure
   src="certificates/optiwisdom-uretken-yapay-zeka-generative-ai.webp"
@@ -32,6 +64,8 @@ Professional certifications, verification IDs, and completed training programs. 
 
 ### Prompt Engineering
 
+Certificate of achievement covering effective prompt design and structured interaction with AI models.
+
 {{< figure
   src="certificates/optiwisdom-prompt-engineering-istem-muhendisligi.webp"
   alt="Sercan Tirnavali - Prompt Engineering Certificate of Achievement, Optiwisdom, December 2026"
@@ -40,6 +74,8 @@ Professional certifications, verification IDs, and completed training programs. 
 >}}
 
 ### Artificial Intelligence, Digitalization, and Philosophy of Technology
+
+Certificate of achievement on the societal, ethical, and philosophical dimensions of AI and digital transformation.
 
 {{< figure
   src="certificates/optiwisdom-yapay-zeka-dijitallesme-teknoloji-felsefesi.webp"
@@ -52,6 +88,8 @@ Professional certifications, verification IDs, and completed training programs. 
 
 ### Learn Object Oriented Programming in Python
 
+Training certificate on object-oriented programming (OOP) principles and software design in Python.
+
 {{< figure
   src="certificates/bootdev-object-oriented-programming-python.webp"
   alt="Sercan Tirnavali - Learn Object Oriented Programming in Python Certificate, Boot.dev, March 2025"
@@ -60,6 +98,8 @@ Professional certifications, verification IDs, and completed training programs. 
 >}}
 
 ### Introduction to Python Course
+
+Training certificate covering programming fundamentals, data structures (`list`, `set`, `dict`), control flow, exceptions, and debugging.
 
 {{< figure
   src="certificates/bootdev-introduction-to-python.webp"
@@ -70,6 +110,8 @@ Professional certifications, verification IDs, and completed training programs. 
 
 ### Java Backend Developer (211 hours)
 
+211-hour comprehensive Java Backend development program certificate of achievement.
+
 {{< figure
   src="certificates/upod-java-backend-developer-211-saat.webp"
   alt="Sercan Tirnavali - Java Backend Developer Certificate of Achievement, UPOD Digital Future Community, August 2024"
@@ -77,6 +119,21 @@ Professional certifications, verification IDs, and completed training programs. 
   class="border border-neutral-200 dark:border-neutral-700 shadow-sm"
 >}}
 
+---
+
+## Frequently Asked Questions
+
+### What certifications does Sercan Tirnavali hold in AI and Document AI?
+
+Sercan Tirnavali holds four Optiwisdom AI certifications: **Document AI: OCR, Page Layout, and Information Extraction** (December 27, 2026), **Generative AI** (December 13, 2026), **Prompt Engineering** (December 13, 2026), and **Artificial Intelligence, Digitalization, and Philosophy of Technology** (December 13, 2026).
+
+### How can the Document AI: OCR, Page Layout, and Information Extraction certificate be verified?
+
+Issued by Optiwisdom on December 27, 2026, this credential can be verified directly using verification ID `a346c41e0b4c692b` or via the [official verification link](https://onkupon.com/tutor-certificate?cert_hash=a346c41e0b4c692b).
+
+### What software development certifications does Sercan Tirnavali hold?
+
+In software engineering, Sercan Tirnavali holds **Learn Object Oriented Programming in Python** (March 1, 2025) and **Introduction to Python Course** (February 17, 2025) from Boot.dev, as well as a 211-hour **Java Backend Developer** certificate from UPOD / Digital Future Community (August 2024).
 
 ---
 
