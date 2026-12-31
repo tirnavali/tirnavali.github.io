@@ -1,0 +1,40 @@
+{{- $title := .Get "title" -}}
+{{- $icon := .Get "icon" -}}
+{{- $badge := .Get "badge" -}}
+{{- $meta := .Get "meta" -}}
+{{- $pills := .Get "pills" -}}
+{{- $headingLevel := .Get "heading" | default "h3" -}}
+<article class="about-card">
+  <div class="about-card__header">
+    <div class="about-card__title-wrap">
+      {{ if $icon }}
+        <span class="about-card__icon" aria-hidden="true">{{ partial "icon.html" $icon }}</span>
+      {{ end }}
+      {{ printf "<%s class=\"about-card__title\">%s</%s>" $headingLevel ($title | htmlEscape) $headingLevel | safeHTML }}
+    </div>
+    {{ if $badge }}
+      <span class="about-card__badge">{{ $badge }}</span>
+    {{ end }}
+  </div>
+  {{ $inner := trim .Inner " \t\n\r" }}
+  {{ if or $inner $pills }}
+    <div class="about-card__body">
+      {{ if $inner }}
+        {{- $inner | markdownify -}}
+      {{ end }}
+      {{ if $pills }}
+        <ul class="about-pills">
+          {{- range (split $pills ",") -}}
+            {{- $trimmed := trim . " \t\n\r" -}}
+            {{- if $trimmed -}}
+              <li class="about-pill">{{ $trimmed }}</li>
+            {{- end -}}
+          {{- end -}}
+        </ul>
+      {{ end }}
+    </div>
+  {{ end }}
+  {{ if $meta }}
+    <div class="about-card__meta">{{ $meta | markdownify }}</div>
+  {{ end }}
+</article>

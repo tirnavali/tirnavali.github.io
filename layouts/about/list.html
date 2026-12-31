@@ -1,0 +1,75 @@
+{{ define "main" }}
+  {{ .Scratch.Set "scope" "list" }}
+  {{ $enableToc := .Params.showTableOfContents | default (site.Params.list.showTableOfContents | default false) }}
+  {{ $showToc := and $enableToc (in .TableOfContents "<ul") }}
+  {{ $isEn := eq .Lang "en" }}
+
+  {{/* Header */}}
+  <header>
+    {{ if .Params.showBreadcrumbs | default (site.Params.list.showBreadcrumbs | default false) }}
+      {{ partial "breadcrumbs.html" . }}
+    {{ end }}
+    <h1 class="mt-5 text-4xl font-extrabold text-neutral-900 dark:text-neutral">{{ .Title }}</h1>
+    <div class="mt-1 mb-2 text-base text-neutral-500 dark:text-neutral-400 print:hidden">
+      {{ partial "article-meta/list.html" (dict "context" . "scope" "single") }}
+    </div>
+  </header>
+
+  {{/* Profile Summary Card */}}
+  <section class="about-hero" aria-label="{{ if $isEn }}Profile overview{{ else }}Profil özeti{{ end }}">
+    {{ with .Site.Params.Author.image }}
+      {{ $authorImage := resources.Get . }}
+      {{ if $authorImage }}
+        {{ $final := $authorImage.Fill "256x256 q94" }}
+        <img
+          class="about-hero__avatar"
+          width="112"
+          height="112"
+          fetchpriority="high"
+          alt="{{ $.Site.Params.Author.name | default `Sercan Tırnavalı` }}"
+          src="{{ $final.RelPermalink }}">
+      {{ end }}
+    {{ end }}
+    <div class="about-hero__body">
+      <p class="about-hero__eyebrow">{{ .Site.Params.Author.name | default "Sercan Tırnavalı" }}</p>
+      <p class="about-hero__headline">{{ .Site.Params.Author.headline }}</p>
+      <ul class="about-hero__meta">
+        <li class="about-hero__meta-item">
+          <span aria-hidden="true">{{ partial "icon.html" "graduation-cap" }}</span>
+          <span>{{ if $isEn }}PhD Student, Artificial Intelligence Studies · Ankara University{{ else }}Doktora Öğrencisi, Yapay Zeka Çalışmaları · Ankara Üniversitesi{{ end }}</span>
+        </li>
+        <li class="about-hero__meta-item">
+          <span aria-hidden="true">{{ partial "icon.html" "location-dot" }}</span>
+          <span>{{ if $isEn }}Turkish Parliament Library · Ankara, Turkey{{ else }}TBMM Kütüphanesi · Ankara, Türkiye{{ end }}</span>
+        </li>
+      </ul>
+      <div class="about-hero__actions">
+        <a class="about-btn about-btn--primary" href="{{ "certificates/" | relLangURL }}">
+          {{ if $isEn }}Certificates (9){{ else }}Sertifikalarım (9){{ end }}
+        </a>
+        <a class="about-btn about-btn--ghost" href="{{ "projects/" | relLangURL }}">
+          {{ if $isEn }}Projects{{ else }}Projelerim{{ end }}
+        </a>
+        <a class="about-btn about-btn--ghost" href="{{ "contact/" | relLangURL }}">
+          {{ if $isEn }}Get in touch{{ else }}İletişim{{ end }}
+        </a>
+      </div>
+    </div>
+  </section>
+
+  {{/* Body */}}
+  {{ $tocMargin := cond $showToc "mt-8" "mt-0" }}
+  {{ $topClass := cond (hasPrefix site.Params.header.layout "fixed") "lg:top-[140px]" "lg:top-10" }}
+  <section class="{{ $tocMargin }} prose flex max-w-full flex-col dark:prose-invert lg:flex-row mb-12">
+    {{ if $showToc }}
+      <div class="order-first lg:ms-auto px-0 lg:order-last lg:ps-8 lg:max-w-2xs">
+        <div class="toc ps-5 print:hidden lg:sticky {{ $topClass }}">
+          {{ partial "toc.html" . }}
+        </div>
+      </div>
+    {{ end }}
+    <div class="min-w-0 min-h-0 max-w-prose w-full">
+      {{ .Content }}
+    </div>
+  </section>
+{{ end }}

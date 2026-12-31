@@ -1,0 +1,22 @@
+{{- $title := .Get "title" -}}
+{{- $org := .Get "org" -}}
+{{- $period := .Get "period" -}}
+<li class="about-timeline__item">
+  <span class="about-timeline__dot" aria-hidden="true"></span>
+  <div class="about-timeline__head">
+    {{ if $title }}
+      <h3 class="about-timeline__title">{{ $title }}</h3>
+    {{ end }}
+    {{ if $period }}
+      <span class="about-timeline__period">{{ $period }}</span>
+    {{ end }}
+  </div>
+  {{ if $org }}
+    <p class="about-timeline__org">{{ $org }}</p>
+  {{ end }}
+  {{ with (trim .Inner " \n\r\t") }}
+    <div class="about-timeline__desc">
+      {{- . | markdownify -}}
+    </div>
+  {{ end }}
+</li>

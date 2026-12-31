@@ -57,6 +57,70 @@
 }
 </script>
 {{ end }}
+{{ if eq .Section "about" }}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  "dateModified": "2026-12-31",
+  "mainEntity": {
+    "@type": "Person",
+    "name": "Sercan Tırnavalı",
+    "alternateName": "Sercan Tirnavali",
+    "url": "https://sercantirnavali.com/",
+    {{- $authorImg := resources.Get "img/author.webp" -}}
+    "image": {{ if $authorImg }}"{{ $authorImg.Permalink }}"{{ else }}"https://sercantirnavali.com/img/author.svg"{{ end }},
+    "email": "mailto:sercantirnavali@live.com",
+    "jobTitle": {{ if eq .Lang "en" }}"Librarian, Software Developer & Document AI Expert"{{ else }}"Kütüphaneci, Yazılım Geliştirici ve Belge Yapay Zekası Uzmanı"{{ end }},
+    "description": {{ if eq .Lang "en" }}"Librarian and software developer at the Turkish Parliament Library. Document AI expert specializing in OCR, layout analysis, information extraction, RAG systems, and Domain-Driven Design (DDD). PhD student in Artificial Intelligence Studies at Ankara University."{{ else }}"TBMM Kütüphanesi'nde kütüphaneci ve yazılım geliştirici. Belge yapay zekası (OCR, sayfa düzeni analizi, bilgi çıkarımı), RAG sistemleri, bilgi erişimi ve Domain-Driven Design (DDD) odaklı yazılım mimarisi alanlarında uzman. Ankara Üniversitesi Yapay Zeka Çalışmaları doktora öğrencisi."{{ end }},
+    "worksFor": {
+      "@type": "Organization",
+      "name": {{ if eq .Lang "en" }}"Grand National Assembly of Turkey (TBMM) Library"{{ else }}"TBMM Kütüphanesi"{{ end }}
+    },
+    "affiliation": {
+      "@type": "CollegeOrUniversity",
+      "name": {{ if eq .Lang "en" }}"Ankara University"{{ else }}"Ankara Üniversitesi"{{ end }}
+    },
+    "alumniOf": [
+      {
+        "@type": "CollegeOrUniversity",
+        "name": {{ if eq .Lang "en" }}"Ahmet Yesevi University (Distance Education)"{{ else }}"Ahmet Yesevi Uzaktan Eğitim"{{ end }}
+      },
+      {
+        "@type": "CollegeOrUniversity",
+        "name": {{ if eq .Lang "en" }}"Hacettepe University"{{ else }}"Hacettepe Üniversitesi"{{ end }}
+      }
+    ],
+    "knowsAbout": [
+      "Document AI",
+      "Optical Character Recognition (OCR)",
+      "Handwritten Text Recognition (HTR)",
+      "Page Layout Analysis",
+      "Information Extraction",
+      "Retrieval-Augmented Generation (RAG)",
+      "Generative AI",
+      "Prompt Engineering",
+      "Domain-Driven Design",
+      "Information Retrieval",
+      "Digital Archives",
+      "Apache Solr",
+      "Elasticsearch",
+      "Java",
+      "Python",
+      "C# / .NET Core",
+      "Ruby on Rails"
+    ],
+    "sameAs": [
+      "https://www.linkedin.com/in/sercan-tirnavali/",
+      "https://github.com/tirnavali",
+      "https://stackoverflow.com/users/8763546/sercan-tirnavali",
+      "https://www.flickr.com/photos/sercant",
+      "https://www.quora.com/profile/Sercan-T%C4%B1rnaval%C4%B1"
+    ]
+  }
+}
+</script>
+{{ end }}
 {{ if eq .Section "certificates" }}
 <script type="application/ld+json">
 {
