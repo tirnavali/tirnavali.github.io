@@ -42,11 +42,11 @@ Ortadaki satır sağ sütuna ait. Başlığın bütün kelimeleri orada, ama art
 
 TBMM 1920 Zabıt Ceridesi’nden altı sayfayı 2 vCPU ve 8 GB RAM ile GPU kullanmadan işledim. Klasik OCR motorlarına ek olarak yeni nesil hafif CPU araçlarını (**Marker 2.2.1**, **Indra OCR 1.3.1** ve **OCRia-nano-1.5**) da aynı 6 sayfada her iki modda ölçtüm. Surya OCR 0.16.7 için yalnızca iki tam sayfa tamamlanabildi.
 
-- **Sütunlar önceden ayrıldığında (Mod B)** en düşük hata oranını Markdown işaretleri temizlendiğinde **Marker 2.2.1** verdi: **%2,89 CER**, **%12,83 WER**, **2,42 sn/sayfa** ve **843 MB RAM**. Ancak ham Markdown çıktısında fihrist tabloları yüzünden CER **%9,84**’e çıkıyor.
-- **Ek temizlik gerektirmeyen en dengeli klasik motor** **Tesseract 5 `tur --psm 6`** oldu: **%3,33 CER**, 7,70 sn/sayfa ve yalnızca **139 MB pik RAM**. Kelime düzeyinde `--psm 4` %14,17 WER verdi.
-- **Tam sayfada (Mod A)** en düşük CER **%18,45** ile **docTR**’a, ikinci en iyi sonuç **%21,44** ile **Marker 2.2.1**’e aitti. PaddleOCR 3’te tam sayfa ile sütun kırpılmış sayfa arasındaki fark **63,9 yüzde puanına** ulaştı.
+- **Sütunlar önceden ayrıldığında (Mod B)** en düşük hata oranını Markdown işaretleri temizlendiğinde **Marker 2.2.1** verdi: **%2,89 CER**, **%12,86 WER**, **2,42 sn/sayfa** ve **843 MB RAM**. Ancak ham Markdown çıktısında fihrist tabloları yüzünden CER **%9,84**’e çıkıyor.
+- **Ek temizlik gerektirmeyen en dengeli klasik motor** **Tesseract 5 `tur --psm 6`** oldu: **%3,33 CER**, 7,70 sn/sayfa ve yalnızca **139 MB pik RAM**. Kelime düzeyinde `--psm 4` %14,28 WER verdi.
+- **Tam sayfada (Mod A)** en düşük CER **%18,42** ile **docTR**’a, ikinci en iyi sonuç **%21,55** ile **Marker 2.2.1**’e aitti. PaddleOCR 3’te tam sayfa ile sütun kırpılmış sayfa arasındaki fark **63,8 yüzde puanına** ulaştı.
 - **Yeni nesil hafif CPU araçları çok hızlı:** **Indra OCR 1.3.1** 0,67–1,10 sn/sayfa (726 MB RAM), **OCRia-nano-1.5** 1,38–2,65 sn/sayfa (538 MB RAM) ile çalıştı. Önemli mimari not: **Marker 2.2.1 metin tanımayı zaten Indra 1.3.1 ile yapıyor**, farkını Surya 0.24.1 layout/tablo katmanıyla yaratıyor.
-- **Türkçe harf ayrımlarını ölçümde kaldırınca** en düşük Folded CER’i **%2,47** ile Marker 2.2.1, hemen ardından **%2,53** ile PaddleOCR 3 verdi.
+- **Türkçe harf ayrımlarını ölçümde kaldırınca** en düşük Folded CER’i **%2,48** ile Marker 2.2.1, hemen ardından **%2,66** ile PaddleOCR 3 verdi.
 
 ## Kurum içinde OCR için neden CPU’yu sınadım?
 
@@ -94,15 +94,15 @@ Aşağıdaki hata oranlarında her sayfaya eşit ağırlık verdim. Süre ve en 
 
 | Motor ve Mod B ayarı | Mod A CER | Mod B CER | Mod B WER | sn/sayfa (B) | Pik RAM |
 |---|---:|---:|---:|---:|---:|
-| Marker 2.2.1 *(Markdown temizlenmiş)* | %21,44 | **%2,89** | **%12,83** | 2,42 | 843 MB |
-| Tesseract 5 `tur --psm 6` | %23,49 | %3,33 | %15,08 | 7,70 | **139 MB** |
-| PaddleOCR 3 `tr` | %67,62 | %3,76 | %17,50 | 29,24 | 6.105 MB |
-| Tesseract 5 `tur --psm 4` | %23,49 | %4,51 | %14,17 | 7,90 | **139 MB** |
-| docTR | **%18,45** | %7,82 | %40,04 | 14,56 | 1.671 MB |
-| EasyOCR `tr` | %68,26 | %7,94 | %37,70 | 30,99 | 4.550 MB |
-| OCRia-nano-1.5 *(LiteParse, temiz)* | %43,78 | %10,95 | %26,06 | 2,65 | 538 MB |
-| RapidOCR | %70,54 | %11,43 | %47,05 | 5,23 | 1.627 MB |
-| Indra OCR 1.3.1 *(temiz)* | %33,37 | %13,64 | %17,37 | **1,10** | 726 MB |
+| Marker 2.2.1 *(Markdown temizlenmiş)* | %21,55 | **%2,89** | **%12,86** | 2,42 | 843 MB |
+| Tesseract 5 `tur --psm 6` | %23,61 | %3,33 | %15,12 | 7,70 | **139 MB** |
+| PaddleOCR 3 `tr` | %67,73 | %3,89 | %17,62 | 29,24 | 6.105 MB |
+| Tesseract 5 `tur --psm 4` | %23,61 | %4,55 | %14,28 | 7,90 | **139 MB** |
+| docTR | **%18,42** | %7,97 | %40,23 | 14,56 | 1.671 MB |
+| EasyOCR `tr` | %68,31 | %8,06 | %37,82 | 30,99 | 4.550 MB |
+| OCRia-nano-1.5 *(LiteParse, temiz)* | %43,79 | %10,94 | %26,10 | 2,65 | 538 MB |
+| RapidOCR | %70,51 | %11,44 | %47,02 | 5,23 | 1.627 MB |
+| Indra OCR 1.3.1 *(temiz)* | %33,48 | %13,70 | %17,41 | **1,10** | 726 MB |
 
 *(Not: Yeni nesil üç araç Markdown ürettiği için tabloda `#`, `**`, `|` gibi biçimlendirme işaretleri temizlenmiş skorlar gösterilmiştir. Ham çıktıda Mod B CER: Marker **%9,84**, OCRia-nano-1.5 **%11,49**, Indra **%14,01**.)*
 
@@ -170,20 +170,20 @@ Bu ayrımı ölçmek için hem referansı hem OCR çıktısını sadeleştirip k
 **Bu grafik bize ne söylüyor?**
 
 - **docTR ve RapidOCR** için Türkçe harf ayrımlarının toplam karakter hatası içindeki payı sırasıyla %60,1 ve %50,9. Sık görülen dönüşümler arasında `ı → i`, `ş → s` ve `ğ → g` var.
-- **Marker 2.2.1** %2,47 ile en düşük Folded CER’i verdi; onu %2,53 ile **PaddleOCR 3** izledi. Türkçe harf ayrımlarını koruduğumuzda hata oranları sırasıyla %2,89 ve %3,76’ya çıkıyor.
+- **Marker 2.2.1** %2,48 ile en düşük Folded CER’i verdi; onu %2,66 ile **PaddleOCR 3** izledi. Türkçe harf ayrımlarını koruduğumuzda hata oranları sırasıyla %2,89 ve %3,89’a çıkıyor.
 - **Tesseract 5** `--psm 6` ile Türkçe harf payı %6,5. Bu motorda eski imladaki `î → i` ve `û → ü` dönüşümleri ayrıca dikkat çekiyor.
 
 | Mod B | CER | Folded CER | Türkçe harflerin hatadaki payı |
 |---|---:|---:|---:|
-| Marker 2.2.1 *(temiz)* | **%2,89** | **%2,47** | %18,1 |
+| Marker 2.2.1 *(temiz)* | **%2,89** | **%2,48** | %18,1 |
 | Tesseract 5 `--psm 6` | %3,33 | %3,19 | %6,5 |
-| PaddleOCR 3 `tr` | %3,76 | %2,53 | %39,6 |
-| Tesseract 5 `--psm 4` | %4,51 | %4,37 | %7,0 |
-| docTR | %7,82 | %3,18 | %60,1 |
-| EasyOCR `tr` | %7,94 | %7,09 | %11,3 |
-| OCRia-nano-1.5 *(temiz)* | %10,95 | %10,34 | %9,7 |
-| RapidOCR | %11,43 | %6,52 | %50,9 |
-| Indra OCR 1.3.1 *(temiz)* | %13,64 | %13,22 | %5,0 |
+| PaddleOCR 3 `tr` | %3,89 | %2,66 | %39,6 |
+| Tesseract 5 `--psm 4` | %4,55 | %4,41 | %7,0 |
+| docTR | %7,97 | %3,33 | %60,1 |
+| EasyOCR `tr` | %8,06 | %7,21 | %11,3 |
+| OCRia-nano-1.5 *(temiz)* | %10,94 | %10,34 | %9,7 |
+| RapidOCR | %11,44 | %6,53 | %50,9 |
+| Indra OCR 1.3.1 *(temiz)* | %13,70 | %13,28 | %5,0 |
 
 İlk iki sütunda sayfa ortalamalarını, son sütunda ise tüm karakterler üzerinden hesaplanan hata payını gösteriyorum. Bu yüzden ilk iki sütunu birbirinden çıkarıp ilkine bölerseniz son sütundaki oranı elde edemezsiniz.
 
@@ -199,7 +199,7 @@ Sonra aynı karşılaştırmayı Tesseract ile bir Münderecat sayfasında yapı
 
 ## Bilimsel dürüstlük ve sınırlılıklar
 
-- **Taslak referans metin (Ground Truth, GT):** Metni tek okuyucu, yapay zekâ desteğiyle hazırladı. Eski imla ve baskı hataları korundu. İkinci bir okuyucuyla uyum ölçülmedi; 19 satır doğrulama bekliyor. `001_p2` için Tesseract çıktısının hizalama iskeleti olarak görülmesi, bu motor lehine yanlılık riski yaratıyor.
+- **İnsan onaylı referans metin (Gold GT v1.0):** İlk aşamada yapay zekâ destekli hazırlanan taslak GT, 6 sayfanın tamamında (15.385 karakter) 300 DPI orijinal görsellerle satır satır karşılaştırılarak insan gözüyle doğrulandı (taslaktan 13 karakterlik / %0,08 düzeltme çıktı, sıralama değişmedi). Eski imla ve baskı özellikleri korundu; ikinci bir bağımsız okuyucuyla (inter-annotator) uyum ölçülmedi.
 - **Örneklem:** Altı sayfa için güven aralığı hesaplamadım. Sonuçları tüm tarihî Türkçe belgelere, farklı baskılara veya Osmanlı harfli metinlere genellemiyorum.
 - **Yerleşim ve ölçek:** Mod B’de insan denetimli bölge sınırlarının yanı sıra görüntü boyutları, Tesseract’ta ise sayfa bölümleme ayarı da değişti. Bu yüzden Okuma Sırası Cezası’nın tamamını yalnızca satırların yer değiştirmesine bağlayamam.
 - **Dil desteği:** RapidOCR’ın denenen PP-OCRv4 mobile ONNX kurulumunda Türkçe tanıma modeli yoktu. docTR’ın kullanılan `crnn_vgg16_bn` tanıyıcısının sözlüğünde de `ı`, `ş` ve `ğ` bulunmuyordu. Sonuçlar bu kurulumlara ait.

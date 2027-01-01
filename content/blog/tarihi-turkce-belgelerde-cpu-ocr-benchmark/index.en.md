@@ -43,11 +43,11 @@ The middle line belongs to the right-hand column. Every word of the heading is p
 
 I processed six pages from the 1920 Grand National Assembly of Türkiye (TBMM) Parliamentary Minutes (*Zabıt Ceridesi*) on a **2 vCPU, 8 GB RAM, GPU-free** machine. Alongside classic OCR engines, I also benchmarked three newer lightweight CPU-native tools (**Marker 2.2.1**, **Indra OCR 1.3.1**, and **OCRia-nano-1.5**) across all six pages in both modes. Surya OCR 0.16.7 completed two full-page runs before timing out.
 
-- **When columns are separated beforehand (Mode B)**, **Marker 2.2.1** (with Markdown syntax stripped) achieved the lowest overall error: **2.89% CER**, **12.83% WER**, **2.42 s/page**, and **843 MB RAM**. In raw Markdown output, however, table formatting on index pages raises its CER to **9.84%**.
-- **For zero post-processing and minimal memory**, **Tesseract 5 `tur --psm 6`** remains the strongest classic baseline at **3.33% CER**, 7.70 s/page, and just **139 MB peak RAM** (`--psm 4` reached 14.17% WER).
-- **On raw full pages (Mode A)**, **docTR** led at **18.45% CER**, followed closely by **Marker 2.2.1** at **21.44%**. For PaddleOCR 3, the gap between full-page and column-cropped CER reached **63.9 percentage points**.
+- **When columns are separated beforehand (Mode B)**, **Marker 2.2.1** (with Markdown syntax stripped) achieved the lowest overall error: **2.89% CER**, **12.86% WER**, **2.42 s/page**, and **843 MB RAM**. In raw Markdown output, however, table formatting on index pages raises its CER to **9.84%**.
+- **For zero post-processing and minimal memory**, **Tesseract 5 `tur --psm 6`** remains the strongest classic baseline at **3.33% CER**, 7.70 s/page, and just **139 MB peak RAM** (`--psm 4` reached 14.28% WER).
+- **On raw full pages (Mode A)**, **docTR** led at **18.42% CER**, followed closely by **Marker 2.2.1** at **21.55%**. For PaddleOCR 3, the gap between full-page and column-cropped CER reached **63.8 percentage points**.
 - **New lightweight CPU engines are dramatically faster:** **Indra OCR 1.3.1** ran at 0.67–1.10 s/page (726 MB RAM) and **OCRia-nano-1.5** at 1.38–2.65 s/page (538 MB RAM). Crucial architectural note: **Marker 2.2.1 uses Indra 1.3.1 under the hood for recognition**, adding Surya 0.24.1 for layout and tables.
-- **When Turkish diacritics are folded out**, Marker 2.2.1 led at **2.47% Folded CER**, followed by PaddleOCR 3 at **2.53%**.
+- **When Turkish diacritics are folded out**, Marker 2.2.1 led at **2.48% Folded CER**, followed by PaddleOCR 3 at **2.66%**.
 
 ## Why benchmark CPU-only open-source OCR for archives?
 
@@ -95,15 +95,15 @@ The error rates below weight every page equally (macro average). Latency and pea
 
 | Engine & Mode B setting | Mode A CER | Mode B CER | Mode B WER | s/page (B) | Peak RAM |
 |---|---:|---:|---:|---:|---:|
-| Marker 2.2.1 *(Markdown stripped)* | 21.44% | **2.89%** | **12.83%** | 2.42 | 843 MB |
-| Tesseract 5 `tur --psm 6` | 23.49% | 3.33% | 15.08% | 7.70 | **139 MB** |
-| PaddleOCR 3 `tr` | 67.62% | 3.76% | 17.50% | 29.24 | 6,105 MB |
-| Tesseract 5 `tur --psm 4` | 23.49% | 4.51% | 14.17% | 7.90 | **139 MB** |
-| docTR | **18.45%** | 7.82% | 40.04% | 14.56 | 1,671 MB |
-| EasyOCR `tr` | 68.26% | 7.94% | 37.70% | 30.99 | 4,550 MB |
-| OCRia-nano-1.5 *(LiteParse, clean)* | 43.78% | 10.95% | 26.06% | 2.65 | 538 MB |
-| RapidOCR | 70.54% | 11.43% | 47.05% | 5.23 | 1,627 MB |
-| Indra OCR 1.3.1 *(clean)* | 33.37% | 13.64% | 17.37% | **1.10** | 726 MB |
+| Marker 2.2.1 *(Markdown stripped)* | 21.55% | **2.89%** | **12.86%** | 2.42 | 843 MB |
+| Tesseract 5 `tur --psm 6` | 23.61% | 3.33% | 15.12% | 7.70 | **139 MB** |
+| PaddleOCR 3 `tr` | 67.73% | 3.89% | 17.62% | 29.24 | 6,105 MB |
+| Tesseract 5 `tur --psm 4` | 23.61% | 4.55% | 14.28% | 7.90 | **139 MB** |
+| docTR | **18.42%** | 7.97% | 40.23% | 14.56 | 1,671 MB |
+| EasyOCR `tr` | 68.31% | 8.06% | 37.82% | 30.99 | 4,550 MB |
+| OCRia-nano-1.5 *(LiteParse, clean)* | 43.79% | 10.94% | 26.10% | 2.65 | 538 MB |
+| RapidOCR | 70.51% | 11.44% | 47.02% | 5.23 | 1,627 MB |
+| Indra OCR 1.3.1 *(clean)* | 33.48% | 13.70% | 17.41% | **1.10** | 726 MB |
 
 *(Note: Because the three newer tools output Markdown, the table shows scores after stripping formatting tokens such as `#`, `**`, and `|`. Raw Mode B CER: Marker **9.84%**, OCRia-nano-1.5 **11.49%**, Indra **14.01%**.)*
 
@@ -169,20 +169,20 @@ To separate alphabet errors from general recognition errors, I recomputed **Fold
 **What this chart tells us:**
 
 - **docTR and RapidOCR** lose **60.1%** and **50.9%** of their total character errors purely to Turkish diacritics (`ı → i`, `ş → s`, `ğ → g`).
-- **Marker 2.2.1** posts the lowest Folded CER at **2.47%**, followed closely by **PaddleOCR 3** at **2.53%**. Requiring exact Turkish characters raises their error rates to 2.89% and 3.76%, respectively.
+- **Marker 2.2.1** posts the lowest Folded CER at **2.48%**, followed closely by **PaddleOCR 3** at **2.66%**. Requiring exact Turkish characters raises their error rates to 2.89% and 3.89%, respectively.
 - **Tesseract 5 (`--psm 6`)** attributes only **6.5%** of its errors to Turkish diacritics, with remaining confusions concentrated on historical circumflexes (`î → i`, `û → ü`).
 
 | Mode B | CER | Folded CER | Turkish diacritic share of errors |
 |---|---:|---:|---:|
-| Marker 2.2.1 *(clean)* | **2.89%** | **2.47%** | 18.1% |
+| Marker 2.2.1 *(clean)* | **2.89%** | **2.48%** | 18.1% |
 | Tesseract 5 `--psm 6` | 3.33% | 3.19% | 6.5% |
-| PaddleOCR 3 `tr` | 3.76% | 2.53% | 39.6% |
-| Tesseract 5 `--psm 4` | 4.51% | 4.37% | 7.0% |
-| docTR | 7.82% | 3.18% | 60.1% |
-| EasyOCR `tr` | 7.94% | 7.09% | 11.3% |
-| OCRia-nano-1.5 *(clean)* | 10.95% | 10.34% | 9.7% |
-| RapidOCR | 11.43% | 6.52% | 50.9% |
-| Indra OCR 1.3.1 *(clean)* | 13.64% | 13.22% | 5.0% |
+| PaddleOCR 3 `tr` | 3.89% | 2.66% | 39.6% |
+| Tesseract 5 `--psm 4` | 4.55% | 4.41% | 7.0% |
+| docTR | 7.97% | 3.33% | 60.1% |
+| EasyOCR `tr` | 8.06% | 7.21% | 11.3% |
+| OCRia-nano-1.5 *(clean)* | 10.94% | 10.34% | 9.7% |
+| RapidOCR | 11.44% | 6.53% | 50.9% |
+| Indra OCR 1.3.1 *(clean)* | 13.70% | 13.28% | 5.0% |
 
 The first two columns report per-page macro averages, whereas the last column is computed micro-wise across all characters in the corpus—so dividing the first two columns directly will not equal the final percentage.
 
@@ -196,7 +196,7 @@ Open page `001_p2` in the interactive viewer below and select PaddleOCR 3 in Ful
 
 ## Methodology & Limitations
 
-- **Draft Ground Truth (GT):** Transcribed by a single reader with AI assistance, preserving historical spelling and print artifacts. Inter-annotator agreement was not measured, and 19 lines remain flagged for verification. Using Tesseract output as an alignment scaffold on `001_p2` introduces a slight potential bias in Tesseract's favor.
+- **Human-Verified Ground Truth (Gold GT v1.0):** The initial AI-assisted draft was manually verified line-by-line against the 300 DPI scans across all 6 pages (15,385 characters; 13 character edits / 0.08% changed, with zero ranking shifts). Historical spelling and print artifacts were preserved; inter-annotator agreement with a second reader was not measured.
 - **Sample size:** Six pages without confidence intervals; findings should not be over-generalized to all historical Turkish prints or Ottoman-script documents.
 - **Layout & scaling:** Mode B alters crop dimensions (and Tesseract's `--psm` setting) alongside region boundaries, so not 100% of the Layout Penalty is purely line reordering.
 - **Language dictionaries:** The tested RapidOCR PP-OCRv4 mobile ONNX bundle lacks a Turkish model, and docTR's `crnn_vgg16_bn` vocabulary omits `ı`, `ş`, and `ğ`.
